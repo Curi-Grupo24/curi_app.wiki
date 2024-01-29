@@ -16,6 +16,10 @@ Know taking into account the problems that were most interresting for us, we pro
 ### Mentor/Monitoring
 Interview made by Diana Silva
 
+https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/91275635-0c98-4ff9-a18d-b749676ccf25
+
+In the interview we found interesting the perspective not only of a student that is looking towards taking a tutorship, but the one who is also interested in being the one who is doing it.
+
 ### Deliverys inside campus
 Interview made by José Fuentes and Diana Silva
 
@@ -25,6 +29,9 @@ Interview made by Boris Reyes
 ### Uniandes Newspaper
 Interview made by José Fuentes
 
+https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/cd7396da-aa73-4eea-aa89-03942823ba75
+
+In the interview we did with Gabriel we understood better what the problem with the events and the information of those are. We found interesting that XXXXXXX
 
 ### Interviews Summary
 After hearing the ideas and problems from the perspective of the students which were the main target of the ones that we selected, we got to the idea of taking XXXXXXX problem, because it has a great value associated for the students and it could help a lot from their perspective and also we found it interesting.
