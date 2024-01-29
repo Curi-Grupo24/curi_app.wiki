@@ -66,6 +66,6 @@ After hearing the ideas and problems of the students, who were our primary targe
 
 ## O2 Interviews
 
-Now that we selected the Tutoring problem, we decided to continue with the interviews and to refine the questions made for them to be helpful on the development of the app. 
+Now that we selected the Tutoring/Mentorship problem, we decided to continue with the interviews and to refine the questions made for them to be helpful on the development of the app. 
 
 
