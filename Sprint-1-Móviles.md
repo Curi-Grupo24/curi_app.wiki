@@ -22,9 +22,14 @@ In the interview the student indicated that the app could be of great value to s
 
 The student also indicated that it would be important for the app to include a tutor profile, in which comments about the tutor could be seen, as well as information that the tutor can provide, such as the grade they received in the subject. Additionally, it would be important for the app to include a chat to facilitate communication between tutors and students. Finally, the student suggested that the app include a calendar in which tutors and students could schedule tutoring sessions, but with knowledge of the topics that will be covered during the session.
 
+#### Insights
+* What, why, how, who
+
 | What | Why    | How    | Who  |
 | :---:   | :---: | :---: | :---: |
 | jiiii | joooo   | juuuu   | jeeeee|
+
+* Journey Map
 
 Based on the information provided by the student, it is recommended that the app include the following features:
 
