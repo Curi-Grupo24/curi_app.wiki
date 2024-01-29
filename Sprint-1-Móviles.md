@@ -14,13 +14,13 @@ After analyzing the possible problems presented on the wiki, we decided to move 
 Know taking into account the problems that were most interresting for us, we proceeded to make some interviews listed down bellow:
 
 ### Mentor/Monitoring
-blah blah blah 
+Interview made by Diana Silva
 
 ### Deliverys inside campus
-blah blah blah
+Interview made by José Fuentes and Diana Silva
 
 ### Student Brigade
-blah blah blah
+Interview made by Boris Reyes
 
 ### Uniandes Newspaper
-blah blah 
+Interview made by José Fuentes
