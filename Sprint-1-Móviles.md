@@ -34,4 +34,4 @@ https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/c
 In the interview we did with Gabriel we understood better what the problem with the events and the information of those are. We found interesting that XXXXXXX
 
 ### Interviews Summary
-After hearing the ideas and problems of the students, who were our primary target, we decided to address the tutoring/mentoring problem. We believe that this problem has great value for students, as it could help them in a variety of ways. Additionally, we found the topic to be interesting.
+After hearing the ideas and problems of the students, who were our primary target, we decided to address the tutoring/mentoring problem. We believe that this problem has great value for students, as it could help them in a variety of ways, both those who are seeking tutoring and those who are willing to offer it. Additionally, we found the topic to be interesting.
