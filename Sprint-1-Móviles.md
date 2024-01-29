@@ -22,21 +22,22 @@ In the interview the student indicated that the app could be of great value to s
 
 The student also indicated that it would be important for the app to include a tutor profile, in which comments about the tutor could be seen, as well as information that the tutor can provide, such as the grade they received in the subject. Additionally, it would be important for the app to include a chat to facilitate communication between tutors and students. Finally, the student suggested that the app include a calendar in which tutors and students could schedule tutoring sessions, but with knowledge of the topics that will be covered during the session.
 
-Recommendations for App Development
-
 Based on the information provided by the student, it is recommended that the app include the following features:
 
 * Tutor Search: The app should allow students to search for tutoring by subject, schedule, and location.
 * Tutor Profile: The tutor profile should include information such as the grade earned in the subject, tutoring experience, comments from other students, and availability to give tutoring.
 * Chat: The app should include a chat to facilitate communication between tutors and students.
 * Calendar: The app should include a calendar in which tutors and students can schedule tutoring sessions.
-These features would make the app more useful and attractive to students who offer and seek tutoring. Also, here are some additional suggestions that could be considered for the app:
+
+Also, here are some additional suggestions that could be considered for the app:
 
 * Pricing: The app could offer a variety of pricing options, such as per-session, per-hour, or per-subject.
 * Ratings and Reviews: The app could allow students to rate and review tutors.
 * Payment Processing: The app could integrate with payment processing services to make it easy for students to pay for tutoring sessions.
-These suggestions could be further explored as the app is developed.
 * Filters on the tutors search.
+
+These suggestions could be further explored as the app is developed.
+
 
 ### Deliverys inside campus
 Interview made by José Fuentes and Diana Silva
