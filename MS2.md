@@ -73,6 +73,8 @@ In the interview we did with Gabriel we understood better what the problem with 
 ### Interviews Summary
 After hearing the ideas and problems of the students, who were our primary target, we decided to address the tutoring/mentoring problem. We believe that this problem has great value for students, as it could help them in a variety of ways, both those who are seeking tutoring and those who are willing to offer it. Additionally, we found the topic to be interesting.
 
+## C2 Brainstorm
+
 ## O2 Interviews
 
 Now that we selected the Tutoring/Mentorship problem, we decided to continue with the interviews and to refine the questions made for them to be helpful on the development of the app. 
