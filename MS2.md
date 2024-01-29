@@ -19,6 +19,7 @@ Interview made by Diana Silva
 https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/91275635-0c98-4ff9-a18d-b749676ccf25
 
 #### Structure
+
 The structure of the interview was the following:
 - 
 - 
