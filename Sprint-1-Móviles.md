@@ -9,7 +9,7 @@ After analyzing the possible problems presented on the wiki, we decided to move 
 3. Student Brigade (from the padlet): The university has a group of students who get training to respond to different situations across campus, generally emergency situations where someone in the community might be at risk. There are already some communication protocols via phones in campus to communicate emergencies to this group. However, this communication could be done faster and more directly with an app available for the uniandes community, where the brigade could recieve alerts of situations reported by people in campus.
 4. Uniandes newspaper, newsletter: the university has some different activities done weekly, but the information is available on the mail and on printed paper, but it is not easily memorable, or discoverable. 
 
-## Interviews
+## O1 Interviews
 
 Know taking into account the problems that were most interresting for us, we proceeded to make some interviews listed down bellow:
 
@@ -63,3 +63,9 @@ In the interview we did with Gabriel we understood better what the problem with 
 
 ### Interviews Summary
 After hearing the ideas and problems of the students, who were our primary target, we decided to address the tutoring/mentoring problem. We believe that this problem has great value for students, as it could help them in a variety of ways, both those who are seeking tutoring and those who are willing to offer it. Additionally, we found the topic to be interesting.
+
+## O2 Interviews
+
+Now that we selected the Tutoring problem, we decided to continue with the interviews and to refine the questions made for them to be helpful on the development of the app. 
+
+
