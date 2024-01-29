@@ -18,6 +18,14 @@ Interview made by Diana Silva
 
 https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/91275635-0c98-4ff9-a18d-b749676ccf25
 
+#### Structure
+The structure of the interview was the following:
+- 
+- 
+- 
+
+#### Summary
+
 In the interview the student indicated that the app could be of great value to students who offer tutoring, as it would facilitate the search for students who need tutoring in a specific subject. Additionally, it would eliminate intermediaries that can make communication between tutors and students more complex.
 
 The student also indicated that it would be important for the app to include a tutor profile, in which comments about the tutor could be seen, as well as information that the tutor can provide, such as the grade they received in the subject. Additionally, it would be important for the app to include a chat to facilitate communication between tutors and students. Finally, the student suggested that the app include a calendar in which tutors and students could schedule tutoring sessions, but with knowledge of the topics that will be covered during the session.
