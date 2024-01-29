@@ -24,3 +24,6 @@ Interview made by Boris Reyes
 
 ### Uniandes Newspaper
 Interview made by José Fuentes
+
+### Interviews Summary
+After hearing the ideas and problems from the perspective of the students which were the main target of the ones that we selected, we got to the idea of taking XXXXXXX problem, because it has a great value associated for the students and it could help a lot from their perspective and also we found it interesting.
