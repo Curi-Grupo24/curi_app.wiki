@@ -60,23 +60,89 @@ These suggestions could be further explored as the app is developed.
 ### Deliverys inside campus
 Interview made by José Fuentes and Diana Silva
 
+#### Structure
+
+The structure of the interview was the following:
+* First question, it's purpose was
+* Second question it's purpose was
+* Third question it's purpose was
+
+#### Summary
+
+<The summary goes here>
+
+#### Insights
+
+* What, why, how, who
+
+| What | Why    | How    | Who  |
+| :---:   | :---: | :---: | :---: |
+| jiiii | joooo   | juuuu   | jeeeee|
+
+* Journey Map
+
 ### Student Brigade
 Interview made by Boris Reyes
+
+#### Structure
+
+The structure of the interview was the following:
+* First question, it's purpose was
+* Second question it's purpose was
+* Third question it's purpose was
+
+#### Summary
+
+<The summary goes here>
+
+#### Insights
+
+* What, why, how, who
+
+| What | Why    | How    | Who  |
+| :---:   | :---: | :---: | :---: |
+| jiiii | joooo   | juuuu   | jeeeee|
+
+* Journey Map
 
 ### Uniandes Newspaper
 Interview made by José Fuentes
 
 https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/cd7396da-aa73-4eea-aa89-03942823ba75
 
-In the interview we did with Gabriel we understood better what the problem with the events and the information of those are. We found interesting that XXXXXXX
+#### Structure
+
+The structure of the interview was the following:
+* First question, it's purpose was
+* Second question it's purpose was
+* Third question it's purpose was
+
+#### Summary
+
+In the interview we did with Gabriel we understood better what the problem with the events and the information of those are. We found interesting that XXXXXXX <The summary goes here>
+
+#### Insights
+
+* What, why, how, who
+
+| What | Why    | How    | Who  |
+| :---:   | :---: | :---: | :---: |
+| jiiii | joooo   | juuuu   | jeeeee|
+
+* Journey Map
+
 
 ### Interviews Summary
+
+<Here goes the 5 minutes long interviews summary>
 After hearing the ideas and problems of the students, who were our primary target, we decided to address the tutoring/mentoring problem. We believe that this problem has great value for students, as it could help them in a variety of ways, both those who are seeking tutoring and those who are willing to offer it. Additionally, we found the topic to be interesting.
 
 ## C2 Brainstorm
+
+<Here goes the Brainstorm>
 
 ## O2 Interviews
 
 Now that we selected the Tutoring/Mentorship problem, we decided to continue with the interviews and to refine the questions made for them to be helpful on the development of the app. 
 
-
+## Prototyping
