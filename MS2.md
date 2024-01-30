@@ -137,10 +137,9 @@ After hearing the ideas and problems of the students, who were our primary targe
 
 ## C2 Brainstorm
 
-<Here goes the Brainstorm>
-
-## O2 Interviews
-
-Now that we selected the Tutoring/Mentorship problem, we decided to continue with the interviews and to refine the questions made for them to be helpful on the development of the app. 
+<Here goes the Brainstorm> Describe the performed brainstorming process (C2) and the solution(s)that came from it. Please, detail the procedure followed in order to derive the mentioned solutions. "The solutions should be based on the situations, journey maps, and interviews
+detailed on the delivered report."
 
 ## Prototyping
+
+Now that we selected the Tutoring/Mentorship problem, we decided to continue with the helpful insights found on the interviews to move forward on the development of the app. 
