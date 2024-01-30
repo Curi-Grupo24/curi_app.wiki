@@ -1,6 +1,4 @@
-# MS2 - Design Thinking
-
-## Problems
+# Problems
 
 After analyzing the possible problems presented on the wiki, we decided to move forward with these ones (three of them are presented by us):
 
@@ -9,11 +7,11 @@ After analyzing the possible problems presented on the wiki, we decided to move 
 3. Student Brigade (from the padlet): The university has a group of students who get training to respond to different situations across campus, generally emergency situations where someone in the community might be at risk. There are already some communication protocols via phones in campus to communicate emergencies to this group. However, this communication could be done faster and more directly with an app available for the uniandes community, where the brigade could recieve alerts of situations reported by people in campus.
 4. Uniandes newspaper, newsletter: the university has some different activities done weekly, but the information is available on the mail and on printed paper, but it is not easily memorable, or discoverable. 
 
-## O1 Interviews
+# O1 Interviews
 
 Know taking into account the problems that were most interresting for us, we proceeded to make some interviews listed down bellow:
 
-### Mentor/Monitoring
+## Mentor/Monitoring
 Interview made by Diana Silva
 
 https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/91275635-0c98-4ff9-a18d-b749676ccf25
@@ -57,7 +55,7 @@ Also, here are some additional suggestions that could be considered for the app:
 These suggestions could be further explored as the app is developed.
 
 
-### Deliverys inside campus
+## Deliverys inside campus
 Interview made by José Fuentes and Diana Silva
 
 #### Structure
@@ -81,7 +79,7 @@ The structure of the interview was the following:
 
 * Journey Map
 
-### Student Brigade
+## Student Brigade
 Interview made by Boris Reyes
 
 #### Structure
@@ -105,7 +103,7 @@ The structure of the interview was the following:
 
 * Journey Map
 
-### Uniandes Newspaper
+## Uniandes Newspaper
 Interview made by José Fuentes
 
 https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/cd7396da-aa73-4eea-aa89-03942823ba75
