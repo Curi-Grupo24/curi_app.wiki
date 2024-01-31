@@ -18,8 +18,9 @@ https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/9
 
 #### Structure
 
-The structure of the interview was the following:
-* First question, it's purpose was
+The structure of the interview was thought to be centered on the students latest experiences with tutorship on the university, we thought of a way to center the questions regarding if the student was a Tutor or the student searching for tutorships or if the student was both. We wanted to make emphasis in the steps he took before and after the tutorship, how was the process of finding the space of the tutorship and the process afterwards, Also we were interested in which functionalities he used and which ones he found valuable on the whole process so that we could take those into account afterwards:
+
+* First Part of the interview: 
 * Second question it's purpose was
 * Third question it's purpose was
 
