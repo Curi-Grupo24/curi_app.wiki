@@ -92,7 +92,7 @@ The structure of the interview was the following:
 
 #### Summary
 
-<The summary goes here>
+A student of Universidad de Los Andes was asked about the student brigade and the medical center, focused on its communication channels. She said that the only resource to get in contact with them is to dial 00000 in the classroom phones.
 
 #### Insights
 
