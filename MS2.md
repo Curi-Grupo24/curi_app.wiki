@@ -33,9 +33,9 @@ The student also indicated that it would be important for the app to include a t
 #### Insights
 * What, why, how, who
 
-| What | Why    | How    | Who  |
-| :---:   | :---: | :---: | :---: |
-| jiiii | joooo   | juuuu   | jeeeee|
+| Situation| What | Why    | How    | Who  |
+| :---:   | :---: | :---: | :---: | :---: |
+| jiiii | joooo   | juuuu   | jeeeee| jaaaaaa|
 
 * Journey Map
 
@@ -74,9 +74,9 @@ The structure of the interview was the following:
 
 * What, why, how, who
 
-| What | Why    | How    | Who  |
-| :---:   | :---: | :---: | :---: |
-| jiiii | joooo   | juuuu   | jeeeee|
+|Situation| What | Why    | How    | Who  |
+| :---:   | :---: | :---: | :---: | :---: |
+| jiiii | joooo   | juuuu   | jeeeee| jaaaaa|
 
 * Journey Map
 
@@ -98,9 +98,9 @@ The structure of the interview was the following:
 
 * What, why, how, who
 
-| What | Why    | How    | Who  |
-| :---:   | :---: | :---: | :---: |
-| jiiii | joooo   | juuuu   | jeeeee|
+| Situation| What | Why    | How    | Who  |
+| :---:   | :---: | :---: | :---: | :---: |
+| jiiii | joooo   | juuuu   | jeeeee| jaaaaaa|
 
 * Journey Map
 
@@ -124,9 +124,9 @@ In the interview we did with Gabriel we understood better what the problem with 
 
 * What, why, how, who
 
-| What | Why    | How    | Who  |
-| :---:   | :---: | :---: | :---: |
-| jiiii | joooo   | juuuu   | jeeeee|
+| Situation| What | Why    | How    | Who  |
+| :---:   | :---: | :---: | :---: | :---: |
+| jiiii | joooo   | juuuu   | jeeeee|  jaaaaaaa|
 
 * Journey Map
 
