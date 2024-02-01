@@ -121,19 +121,18 @@ The structure of the interview was the following:
 * First question, it's purpose was to introduce the idea about the Uniandes newspaper app so we can identify if the idea can delight the university students or, if they think is not a useful idea.
 * Second question it's purpose was to identify how adding a categorization feature would improve the app that we were currently discussing.
 * Third question it's purpose was to identify if the interviewed person is a possible target audience for this idea.
-* Fourth question it's purpose was to identify the already implemented solutions that university have worked around and a student is awarded of and recognizes the possible pain points of using those solutions.
+* Fourth question it's purpose was to identify the already implemented solutions that the university has worked around and a student is awarded of and recognizes the possible pain points of using those solutions.
 
 #### Summary
 
-In the interview we did with Gabriel we understood better what the problem with the events and the information of those are. We found interesting that XXXXXXX <The summary goes here>
-
+In the interview we did with Gabriel we understood better what the problem with the events and the information of those are. We found it interesting that the university faculties have different newsletters and events and all the information isn't easily accessible and isn't all in one place.
 #### Insights
 
 * What, why, how, who
 
 | Situation| What | Why    | How    | Who  |
 | :---:   | :---: | :---: | :---: | :---: |
-| jiiii | joooo   | juuuu   | jeeeee|  jaaaaaaa|
+| 1 | A student wants to search for events that the university offers.  | He doesn't know where to find all the events published so he feels confused because it lacks information about the events | The only information about events of his University is from his faculty through email but he wants to different events from other faculties|  Gabriel a systems engineer student from university of los Andes |
 
 * Journey Map
 
