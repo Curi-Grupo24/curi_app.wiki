@@ -86,9 +86,14 @@ _Interview made by Boris Reyes_
 #### Structure
 
 The structure of the interview was the following:
-* First question, it's purpose was
-* Second question it's purpose was
-* Third question it's purpose was
+* What do you know about the student brigade? It's purpose was to introduce the main actor of the problem.
+* Have you seen the brigade helping someone or attending any kind of emergency call? It's purpose was to check for previews experence with the students brigade looking for information related to the problem.
+* What do you think about the time it took them to arrive? It's purpose was to follow up interesting information due to the emotions expressed by the interviewee.
+* What do you know about the comminication channels between students and emergency teams? It's purpose was to understand the point of view of someone that doesn't know about the project and the solution.
+* What do you know about the medic center? It's purpose was to explore and seek for information not directly related to the problem but to the topic (how to ask for assitance in an emergency situation) looking for different aproaches to the problem stated, or even if there was a bigger one that could gide us to a better solution.
+* Do you think is an issue the way we're communicating in this kind of situations from us, from the role of students, and the logistics persons? It's purpose was to validate if the thoughts I had till that moment of the interview were correct. Also, to validate if the problem that we stated was a real one.
+* Can you think any idea using technology tbhat could help us throught this situation, related to get help in this kind of situations? It's purpose was to understand if, from the point of view from an external source, a technological solution is required.
+*Do you think the community is mind opened in therms of helping people, or that they are used to help others in this kind of situations? It's purpose was to see the feelings that the interviewee had experienced throughout the talk, and her perspective of how likely people are to help in order to comprenhend how useful is our solution
 
 #### Summary
 
