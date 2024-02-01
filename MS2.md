@@ -92,15 +92,16 @@ The structure of the interview was the following:
 
 #### Summary
 
-A student of Universidad de Los Andes was asked about the student brigade and the medical center, focused on its communication channels. She said that the only resource to get in contact with them is to dial 00000 in the classroom phones.
+Katherin, a student of Universidad de Los Andes, was asked about the student brigade and the medical center, focused on its communication channels. She said that the only resource to get in contact with them is to dial 00000 in the classroom phones. Also, in emergency situations, she said to feel powerless and frustrated as the help arrived 10 to 15 minutes after the call and she was not able to help the people that where having the emergency.
+
 
 #### Insights
 
 * What, why, how, who
 
-| Situation| What | Why    | How    | Who  |
+| Situation| What | Why | How    | Who  |
 | :---:   | :---: | :---: | :---: | :---: |
-| jiiii | joooo   | juuuu   | jeeeee| jaaaaaa|
+| How does people act when someone is in an emergency situation | She dialled 0000 and waits 10 to 15 minutes for the help to arrive | She doesn't know any different communication channel to seek for the paramedics or the student brigade help | She entered to a classroom, grabed the phone and dialled 0000. While she was waiting, she felt frustrated and powerless as she couldn't give any help to the person | Katherin, physics student of Universidad de Los Andes |
 
 * Journey Map
 
