@@ -118,7 +118,7 @@ https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/c
 #### Structure
 
 The structure of the interview was the following:
-* First question, it's purpose was
+* First question, it's purpose was to introduce the idea about the Uniandes newspaper app so we can identify if the idea can delight the university students or, if they think is not a useful idea.
 * Second question it's purpose was
 * Third question it's purpose was
 
