@@ -119,8 +119,9 @@ https://github.com/alejandrasilvalvarez/ISIS3510_202401_Team23/assets/53884974/c
 
 The structure of the interview was the following:
 * First question, it's purpose was to introduce the idea about the Uniandes newspaper app so we can identify if the idea can delight the university students or, if they think is not a useful idea.
-* Second question it's purpose was
-* Third question it's purpose was
+* Second question it's purpose was to identify how adding a categorization feature would improve the app that we were currently discussing.
+* Third question it's purpose was to identify if the interviewed person is a possible target audience for this idea.
+* Fourth question it's purpose was to identify the already implemented solutions that university have worked around and a student is awarded of and recognizes the possible pain points of using those solutions.
 
 #### Summary
 
