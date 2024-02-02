@@ -144,7 +144,7 @@ In the interview we did with Gabriel we understood better what the problem with 
 
 * Journey Map
 
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/53950964/b62080a3-c4c2-4b19-b0e5-7ee8f91a09bd)
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/53950964/ba274a4b-bae7-462e-b9fc-d318cf261ae0)
 
 ## Interviews Summary
 
