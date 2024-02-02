@@ -132,7 +132,10 @@ In the interview we did with Gabriel we understood better what the problem with 
 
 | Situation| What | Why    | How    | Who  |
 | :---:   | :---: | :---: | :---: | :---: |
-| 1 | A student wants to search for events that the university offers.  | He doesn't know where to find all the events published so he feels confused because it lacks information about the events | The only information about events of his University is from his faculty through email but he wants to different events from other faculties|  Gabriel a systems engineer student from university of los Andes |
+| 1 | A student wants to search for all events that the university offers.  | He doesn't know where to find all the events published so he feels confused because it lacks information about the events | The only information about events of his University is from his faculty through email but he wants to different events from other faculties|  Gabriel a systems engineer student from university of los Andes |
+| 2 | A student wants to search for news about the faculty of Antropology.  | He doesn't know where to find all the events published so he feels confused because it lacks information about the events | The only information about events of his University is from his faculty through email but he wants to different events from other faculties|  Gabriel a systems engineer student from university of los Andes |
+| 3 | A student wants to search for news about the faculty of Antropology.  | He doesn't know where to find all the events published so he feels confused because it lacks information about the events | The only information about events of his University is from his faculty through email but he wants to different events from other faculties|  Gabriel a systems engineer student from university of los Andes |
+| 4 | A student wants to search for news about the faculty of Antropology.  | He doesn't know where to find all the events published so he feels confused because it lacks information about the events | The only information about events of his University is from his faculty through email but he wants to different events from other faculties|  Gabriel a systems engineer student from university of los Andes |
 
 * Journey Map
 
