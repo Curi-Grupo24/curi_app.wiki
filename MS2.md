@@ -152,6 +152,8 @@ After hearing the ideas and problems of the students, who were our primary targe
 <Here goes the Brainstorm> Describe the performed brainstorming process (C2) and the solution(s)that came from it. Please, detail the procedure followed in order to derive the mentioned solutions. "The solutions should be based on the situations, journey maps, and interviews
 detailed on the delivered report."
 
+We define our problem as The difficulty of looking for mentor/monitoring spaces known as "Monitorias" on the university and realize with the interviews and journey map,  that the most common practice to find one is to publish the needs on a Facebook group and wait for it to be attended by another student and that makes it quite difficult to find appropriate tutors for a specific subject, and we decided that we want it to improve that aspect of the problem. First, we had a brainstorm of 15 minutes  where every group member put a post-it with his idea in 
+
 ## Prototyping
 
 Now that we selected the Tutoring/Mentorship problem, we decided to continue with the helpful insights found on the interviews to move forward on the development of the app. 
