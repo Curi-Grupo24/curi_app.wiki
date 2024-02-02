@@ -109,7 +109,7 @@ Katherin, a student of Universidad de Los Andes, was asked about the student bri
 | How does people act when someone is in an emergency situation | She dialled 0000 and waits 10 to 15 minutes for the help to arrive | She doesn't know any different communication channel to seek for the paramedics or the student brigade help | She entered to a classroom, grabed the phone and dialled 0000. While she was waiting, she felt frustrated and powerless as she couldn't give any help to the person | Katherin, physics student of Universidad de Los Andes |
 
 * Journey Map
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/53950964/b62080a3-c4c2-4b19-b0e5-7ee8f91a09bd)
+
 
 ## Uniandes Newspaper
 Interview made by José Fuentes
@@ -139,7 +139,7 @@ In the interview we did with Gabriel we understood better what the problem with 
 | 4 | A student wants to know about an open course given by the faculty of medicine. | He doesn't know where to find the open clases published so he feels desperate because he wants to try different things but lack of knowledge about the open classes doesn't let him search open classes that he would like to try | The only information about events of his University is from his faculty through email but he wants to different events from other faculties|  A student interested in medicine from university of Los Andes |
 
 * Journey Map
-
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/53950964/b62080a3-c4c2-4b19-b0e5-7ee8f91a09bd)
 
 ## Interviews Summary
 
