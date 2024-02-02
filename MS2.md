@@ -106,7 +106,7 @@ Katherin, a student of Universidad de Los Andes, was asked about the student bri
 
 | Situation| What | Why | How    | Who  |
 | :---:   | :---: | :---: | :---: | :---: |
-| How does people act when someone is in an emergency situation | She dialled 0000 and waits 10 to 15 minutes for the help to arrive | She doesn't know any different communication channel to seek for the paramedics or the student brigade help | She entered to a classroom, grabed the phone and dialled 0000. While she was waiting, she felt frustrated and powerless as she couldn't give any help to the person | Katherin, physics student of Universidad de Los Andes |
+| 1 | A student dial 0000 in an classroom phone when she sees someone that needs help, it's an emergency situation. | She doesn't know any different communication channel to seek for the paramedics or the student brigade help. | She entered to a classroom, grabed the phone and dialled 0000 being worried about the person that needs help. | 20 age woman, Physics student at Universidad de los Andes. |
 
 * Journey Map
 
