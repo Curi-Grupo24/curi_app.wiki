@@ -119,6 +119,8 @@ Katherin, a student of Universidad de Los Andes, was asked about the student bri
 
 * Journey Map
 
+![Journey Map](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/69730537/7b34d99b-cf3e-425a-be29-49c06c137277)
+
 
 ## Uniandes Newspaper
 Interview made by José Fuentes
