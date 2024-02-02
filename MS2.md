@@ -139,6 +139,7 @@ In the interview we did with Gabriel we understood better what the problem with 
 | 4 | A student wants to know about an open course given by the faculty of medicine. | He doesn't know where to find the open clases published so he feels desperate because he wants to try different things but lack of knowledge about the open classes doesn't let him search open classes that he would like to try | The only information about events of his University is from his faculty through email but he wants to different events from other faculties|  A student interested in medicine from university of Los Andes |
 
 * Journey Map
+
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/53950964/b62080a3-c4c2-4b19-b0e5-7ee8f91a09bd)
 
 ## Interviews Summary
