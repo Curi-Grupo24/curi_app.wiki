@@ -39,6 +39,11 @@ The student also indicated that it would be important for the app to include a t
 
 * Journey Map
 
+![3](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/53884974/73dca267-8d1c-4107-9965-3fec6386e173)
+![2](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/53884974/158f315d-64b8-49cf-b4cb-4f23fc38439d)
+
+We decided to deliver two journey maps due to the different needs when someone is a student taking a tutorship and someone giving the tutorship
+
 Based on the information provided by the student, it is recommended that the app include the following features:
 
 * Tutor Search: The app should allow students to search for tutoring by subject, schedule, and location.
