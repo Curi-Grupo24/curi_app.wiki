@@ -107,6 +107,10 @@ Katherin, a student of Universidad de Los Andes, was asked about the student bri
 | Situation| What | Why | How    | Who  |
 | :---:   | :---: | :---: | :---: | :---: |
 | 1 | A student dial 0000 in an classroom phone when she sees someone that needs help, it's an emergency situation. | She doesn't know any different communication channel to seek for the paramedics or the student brigade help. | She entered to a classroom, grabed the phone and dialled 0000 being worried about the person that needs help. | 20 age woman, Physics student at Universidad de los Andes. |
+| 2 | The student waits up to 15 minutes till the help arrives | She doesn't has the knowledge to help the person in need | She's feeling frustrated and powerless. | 20 age woman, Physics student at Universidad de los Andes. |
+| 3 | A student is trying to get an appoinment at the Mediacal Center | A friend of hers is feeling sick | As she's receiving a negative response she feels frustration and anger | 20 age woman, Physics student, and 23 age man, Software and Systems Engineering at Universidad de los Andes. |
+| 4 | A student is trying to think about a way to integrate technology to the communication issue | She was asked to by the interviwer | She's feeling confused as she thinks that there's already a system in wich the students brigade and the uniandes logistics department communicates. | 20 age woman, Physics student at Universidad de los Andes. |
+
 
 * Journey Map
 
