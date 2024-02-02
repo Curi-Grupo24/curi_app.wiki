@@ -35,7 +35,10 @@ The student also indicated that it would be important for the app to include a t
 
 | Situation| What | Why    | How    | Who  |
 | :---:   | :---: | :---: | :---: | :---: |
-| jiiii | joooo   | juuuu   | jeeeee| jaaaaaa|
+| 1 | joooo   | juuuu   | jeeeee| jaaaaaa|
+| 2| joooo   | juuuu   | jeeeee| jaaaaaa|
+| 3| joooo   | juuuu   | jeeeee| jaaaaaa|
+| 4| joooo   | juuuu   | jeeeee| jaaaaaa|
 
 * Journey Map
 
@@ -59,31 +62,6 @@ Also, here are some additional suggestions that could be considered for the app:
 * Filters on the tutors search.
 
 These suggestions could be further explored as the app is developed.
-
-
-## Deliverys inside campus
-_Interview made by José Fuentes and Diana Silva_
-
-#### Structure
-
-The structure of the interview was the following:
-* First question, it's purpose was
-* Second question it's purpose was
-* Third question it's purpose was
-
-#### Summary
-
-<The summary goes here>
-
-#### Insights
-
-* What, why, how, who
-
-|Situation| What | Why    | How    | Who  |
-| :---:   | :---: | :---: | :---: | :---: |
-| jiiii | joooo   | juuuu   | jeeeee| jaaaaa|
-
-* Journey Map
 
 ## Student Brigade
 _Interview made by Boris Reyes_
