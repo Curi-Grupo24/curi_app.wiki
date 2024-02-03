@@ -68,6 +68,8 @@ These suggestions could be further explored as the app is developed.
 ## Student Brigade
 _Interview made by Boris Reyes_
 
+https://youtu.be/23EfyahKrR0
+
 #### Structure
 
 The structure of the interview was the following:
