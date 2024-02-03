@@ -9,7 +9,9 @@ After analyzing the possible problems presented on the padlet, we decided to mov
 
 # Interviews
 
-Know taking into account the problems that were most interresting for us, we proceeded to make some interviews listed down bellow:
+Know taking into account the problems that were most interresting for us, we proceeded to make some interviews listed down bellow. But first, here is a summary with the most important parts of the interviews:
+
+https://youtu.be/GTlta5BrvvU
 
 ## Mentor/Monitoring
 _Interview made by Diana Silva_
