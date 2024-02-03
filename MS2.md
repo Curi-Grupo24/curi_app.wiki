@@ -134,8 +134,9 @@ In the interview we did with Gabriel we understood better what the problem with 
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team23/assets/53950964/ba274a4b-bae7-462e-b9fc-d318cf261ae0)
 
 ## Interviews Summary
-
 <Here goes the 5 minutes long interviews summary>
+https://youtu.be/GTlta5BrvvU
+
 After hearing the ideas and problems of the students, who were our primary target, we decided to address the tutoring/mentoring problem. We believe that this problem has great value for students, as it could help them in a variety of ways, both those who are seeking tutoring and those who are willing to offer it. Additionally, we found the topic to be interesting.
 
 ## C2 Brainstorm
