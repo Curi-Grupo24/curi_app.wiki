@@ -35,10 +35,10 @@ The student also indicated that it would be important for the app to include a t
 
 | Situation| What | Why    | How    | Who  |
 | :---:   | :---: | :---: | :---: | :---: |
-| 1 | joooo   | juuuu   | jeeeee| jaaaaaa|
-| 2| joooo   | juuuu   | jeeeee| jaaaaaa|
-| 3| joooo   | juuuu   | jeeeee| jaaaaaa|
-| 4| joooo   | juuuu   | jeeeee| jaaaaaa|
+| 1 | A tutor wants to give a tutorship to earn some money| Because he has needs and the knowledge to help another student in need| Usually if the tutor does not have a tutorship on one of the unversity available spaces as Cupitaller, he would search for students in need on the facebook group "Cbus que deberías meter", but it could be tedious as there are a lot of posts each day| A student that wants to give a tutorship|
+| 2| A student wants to book a tutorship but the spaces on the university are all booked up| The student is in need to understand the topics of a class or with a homework| The student is going to search for monitors on facebook on groups of the university or from voice to voice recomendations| A student who wants to take a tutorship|
+| 3| A tutor wants to know how to improve in his tutorships| because he wants to do better and get even more recommendations| The student is going to ask after a tutorship how it went, but could not always be the truth| A student giving the tutorship|
+| 4| After the tutorship was taken, the student asks how much was it, but it was more expensive of what he thought so he negociates| he is going to negotiate because the price was not talked beforehand| after the tutorship the student and the tutor are going to negotiate the price of the tutorship| The student and the Tutor whohad the tutorship |
 
 * Journey Map
 
