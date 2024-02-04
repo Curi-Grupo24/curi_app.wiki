@@ -6,9 +6,9 @@
 <Fotito>
 
 <Here goes the description of the brainstorming process>
-- diverge:
-- Converge:
-- Group:
+* diverge:
+* Converge:
+* Group:
 
 Link al miró
 
