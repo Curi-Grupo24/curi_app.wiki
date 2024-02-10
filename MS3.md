@@ -47,5 +47,6 @@ _Persona made out of a student in his last years who also wants to give and rece
 
 ### Persona 2:
 
+[PERSONA BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 ## Solution of the problem selected
 You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
