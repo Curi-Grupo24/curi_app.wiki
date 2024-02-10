@@ -14,7 +14,7 @@ To address this issue and give some smart features, we initially divided potenti
 
 * _smart features for tutors_
 
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/60ab1387-5a7b-4e56-9dac-19dbc80f3464)
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/d930b169-d704-4173-a717-166cc3325ad2)
 
 [BRAINSTORM BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 
