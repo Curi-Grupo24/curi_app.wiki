@@ -12,6 +12,7 @@ To address this issue and give some smart features, we initially divided potenti
 
 Then, we repeated the brainstorming process for tutors, exploring potential solutions from their perspective. The same divergence, grouping, voting, and convergence steps were applied to distill the ideas into a unified solution. Through this collaborative process, we aim to enhance the experience for both students and tutors in the university mentorship system.
 
+Phases of the Brainstorming:
 * diverge: A 15 minute brainstorming session where each team member generated ideas for improving the student's experience
 * Converge: Identifying common themes among the ideas and grouping them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
 
