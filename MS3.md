@@ -8,7 +8,8 @@ We recognized a difficulty within the university system concerning the location 
 To address this issue and give some smart features, we initially divided potential solutions into two categories, considering the perspectives of both possible actors in the app (students and tutors). We conducted a 15-minute brainstorming session where each team member generated ideas for improving the student's experience. And we came out with the following ideas:
 
 * _smart features for students_
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/bee1d15a-be44-421d-8ddc-18e5bd8f4708)
+
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/bf9d08b3-6ccd-4177-8249-4a7be38488b7)
 
 
 * _smart features for tutors_
