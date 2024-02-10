@@ -3,12 +3,17 @@
 
 ## Brainstorming process
 - Evidence of the Brainstorming process
+
 <Fotito>
 
-<Here goes the description of the brainstorming process>
-* diverge:
-* Converge:
-* Group:
+We identified a challenge in the university system related to the difficulty of finding mentorship or monitoring spaces, commonly known as "Monitorias." Through interviews and a journey map analysis, we discovered that the approach for students seeking assistance is to post their needs on a Facebook group and wait for another student to respond. This method often leads to challenges in finding suitable tutors for specific subjects. Our goal is to enhance this aspect of the problem. 
+
+To address this issue and give some smart features, we initially divided potential solutions into two categories, considering the perspectives of both possible actors in the app (students and tutors). We conducted a 15 minute brainstorming session where each team member generated ideas for improving the student's experience, this phase, called divergence, was followed by a process called Converge where we identifyed common themes among the ideas and grouped them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
+
+Then, we repeated the brainstorming process for tutors, exploring potential solutions from their perspective. The same divergence, grouping, voting, and convergence steps were applied to distill the ideas into a unified solution. Through this collaborative process, we aim to enhance the experience for both students and tutors in the university mentorship system.
+
+* diverge: A 15 minute brainstorming session where each team member generated ideas for improving the student's experience
+* Converge: Identifying common themes among the ideas and grouping them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
 
 Link al miró
 
