@@ -15,9 +15,8 @@ Then, we repeated the brainstorming process for tutors, exploring potential solu
 Phases of the Brainstorming:
 * diverge: A 15 minute brainstorming session where each team member generated ideas for improving the student's experience
 * Converge: Identifying common themes among the ideas and grouping them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
-[BRAINSTORM BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 
-Link al miró
+[BRAINSTORM BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 
 ## Problem/solution description and the decision
 
