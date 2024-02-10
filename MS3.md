@@ -2,25 +2,30 @@
 <Here goes the description of the problem/solution>
 
 ## Brainstorming process
-- Evidence of the Brainstorming process
 
-<Fotito>
+We recognized a difficulty within the university system concerning the location of mentorship or monitoring opportunities, commonly referred to as "Monitorias." After conducting interviews and analyzing a journey map, we found that students typically address their assistance needs by posting on a Facebook group and awaiting responses from fellow students. This approach frequently results in difficulties in finding appropriate tutors for specific subjects. Our objective is to improve this particular aspect of the issue.
 
-We identified a challenge in the university system related to the difficulty of finding mentorship or monitoring spaces, commonly known as "Monitorias." Through interviews and a journey map analysis, we discovered that the approach for students seeking assistance is to post their needs on a Facebook group and wait for another student to respond. This method often leads to challenges in finding suitable tutors for specific subjects. Our goal is to enhance this aspect of the problem. 
+To address this issue and give some smart features, we initially divided potential solutions into two categories, considering the perspectives of both possible actors in the app (students and tutors). We conducted a 15-minute brainstorming session where each team member generated ideas for improving the student's experience. And we came out with the following ideas:
 
-To address this issue and give some smart features, we initially divided potential solutions into two categories, considering the perspectives of both possible actors in the app (students and tutors). We conducted a 15 minute brainstorming session where each team member generated ideas for improving the student's experience, this phase, called divergence, was followed by a process called Converge where we identifyed common themes among the ideas and grouped them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
+* _smart features for students_
+
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/26d19d35-fd88-4c82-a043-29b4d733aea1)
+
+* _smart features for tutors_
+
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/60ab1387-5a7b-4e56-9dac-19dbc80f3464)
+
+[BRAINSTORM BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
+
+## Problem/solution description and the decision
+
+As we described before we identified a challenge in the university system related to the difficulty of finding mentorship or monitoring spaces, commonly known as "Monitorias." To address this issue and give some smart features, we initially divided potential solutions into two categories, considering the perspectives of both possible actors in the app (students and tutors). We conducted a 15 minute brainstorming session where each team member generated ideas for improving the student's experience, this phase, called divergence, was followed by a process called Converge where we identifyed common themes among the ideas and grouped them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
 
 Then, we repeated the brainstorming process for tutors, exploring potential solutions from their perspective. The same divergence, grouping, voting, and convergence steps were applied to distill the ideas into a unified solution. Through this collaborative process, we aim to enhance the experience for both students and tutors in the university mentorship system.
 
 Phases of the Brainstorming:
 * diverge: A 15 minute brainstorming session where each team member generated ideas for improving the student's experience.
 * Converge: Identifying common themes among the ideas and grouping them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
-
-[BRAINSTORM BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
-
-## Problem/solution description and the decision
-
-You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class
 
 ## XY empathy maps
 
