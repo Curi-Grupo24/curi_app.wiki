@@ -56,6 +56,9 @@ _Persona made out of a student in his last years who also wants to give and rece
 
 ### Persona 2:
 
+<img width="664" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/b4bbcad8-6779-4ec1-abab-5f90bd2e5b94">
+
+
 [PERSONA BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 ## Solution of the problem selected
 You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
