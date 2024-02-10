@@ -33,6 +33,8 @@ map should correspond to a different prospective user. You should answer each qu
 
 * _Empathy map made by José Fuentes_ ( Empathy map about a student who also wants to give and receive tutorships ).
 
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/dee3c8b6-47fc-4ac5-b6d0-34308128032d)
+
 * _Empathy map made by Boris Reyes_
 
 <Espacio para un empathy map>
