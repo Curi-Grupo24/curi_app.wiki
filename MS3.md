@@ -66,7 +66,7 @@ _Persona made out of a student in his last years who also wants to give and rece
 
 ### Persona 2:
 
-_Persona made of a student who is worried about his grades and he is not able to find the slots available to ask the questions he has and the professor takes too much time to answer his questions. He wants to have a good grade on science classes as he is not on a science career and the topics are more difficult to adress than the ones on his field. He wants to have flexibility on his schedule and someone who answers his questions quickly, but does not know who to ask or where to find help other than his professor. _
+_Persona made of a student who is worried about his grades and he is not able to find the slots available to ask the questions he has and the professor takes too much time to answer his questions. He wants to have a good grade on science classes as he is not on a science career and the topics are more difficult to adress than the ones on his field. He wants to have flexibility on his schedule and someone who answers his questions quickly, but does not know who to ask or where to find help other than his professor._
 
 <img width="664" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/b4bbcad8-6779-4ec1-abab-5f90bd2e5b94">
 
