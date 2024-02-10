@@ -1,5 +1,4 @@
 # Selected problem/solution
-<Here goes the description of the problem/solution>
 
 ## Brainstorming process
 
@@ -72,5 +71,10 @@ _Persona made of a student who is worried about his grades and he is not able to
 
 
 [PERSONA BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
+
 ## Solution of the problem selected
-You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
+We have identified a convergence between two issues, which essentially involves one: student tutoring at university. It is important to highlight that it is difficult for a student who wants to offer tutoring to find someone to help, but it is also challenging for a student who needs help to know how to search or whom to ask for references regarding tutoring at the university, which is often a common practice, but currently done through channels like Facebook or Instagram, which can be time-consuming and tedious to navigate.
+
+Therefore, we propose as a general solution to integrate both profiles within the problem. We believe that one way to more easily locate tutoring spaces could be to consolidate these channels into a single platform. Here, a student can register for the classes they are taking each semester, thereby selecting the classes they are enrolled in. Within each class, there would be a section for tutors, where their qualifications, available times, and a chat feature for communication can be displayed. This would not only make it easier for students who want to help others and earn income from tutoring to set up their profiles with their qualifications but also serve as an effective means of disseminating assistance to those in need.
+
+This approach could greatly improve the management of student-led tutoring at the university, providing substantial value to both tutors and students seeking academic support.
