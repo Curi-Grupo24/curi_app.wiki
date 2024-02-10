@@ -28,7 +28,7 @@ Remember that each empathy
 map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course.
 
 <Espacio para un empathy map>
-_Empathy map made by Diana Silva_
+* _Empathy map made by Diana Silva_
 
 
 * _Empathy map made by José Fuentes_
@@ -36,7 +36,7 @@ _Empathy map made by Diana Silva_
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/42990459-2d52-4c72-ad85-c2f801df4f7f)
 
 <Espacio para un empathy map>
-_Empathy map made by Boris Reyes_
+* _Empathy map made by Boris Reyes_
 
 ## YX personas
 
