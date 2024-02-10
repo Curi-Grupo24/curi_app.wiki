@@ -44,7 +44,7 @@ Phases of the Brainstorming:
 Remember that each empathy
 map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course.
 
-* _Empathy map made by Diana Silva_
+* _Empathy map made by Diana Silva_ ( Empathy map about a student who is seeking tutorships or having answers on his classes inquiries )
 
 <img width="1026" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/b253ffcf-c618-495e-90a0-feb3a4e07a4b">
 
