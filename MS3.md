@@ -9,12 +9,21 @@ To address this issue and give some smart features, we initially divided potenti
 
 * _smart features for students_
 
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/90da0898-db44-4d70-b709-9495a9e64c8b)
+<img width="1281" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/d40cbc25-1c22-4c9f-ab52-9ae9a940e721">
 
 
 * _smart features for tutors_
 
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/d930b169-d704-4173-a717-166cc3325ad2)
+<img width="1330" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/4855e70e-7c91-456f-b5fc-12e38bf6df8d">
+
+After this initial brainstorming process we did the converge process by grouping the topics that were similar and voted for the ones we thought were the ones with more value, here you can see each member votes on the converge process:
+
+* _smart features for students_
+<img width="863" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/d55c078c-9448-4627-ab28-94fa6c8db925">
+
+* _smart features for tutors_
+<img width="639" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/831ec50f-6256-4191-bf64-2b417ea5d25b">
+
 
 [BRAINSTORM BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 
