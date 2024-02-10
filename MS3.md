@@ -51,7 +51,7 @@ map should correspond to a different prospective user. You should answer each qu
 
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/dee3c8b6-47fc-4ac5-b6d0-34308128032d)
 
-* _Empathy map made by Boris Reyes_
+* _Empathy map made by Boris Reyes_ (Empathy map of a sutudent who takes and gives tutorships)
 <img width="736" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/c1da6d42-971c-44e5-ba69-4903fcac1a2d">
 
 
