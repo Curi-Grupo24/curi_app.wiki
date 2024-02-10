@@ -9,7 +9,7 @@ To address this issue and give some smart features, we initially divided potenti
 
 * _smart features for students_
 
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/bf9d08b3-6ccd-4177-8249-4a7be38488b7)
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/90da0898-db44-4d70-b709-9495a9e64c8b)
 
 
 * _smart features for tutors_
