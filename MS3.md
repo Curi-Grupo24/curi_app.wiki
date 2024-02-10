@@ -32,6 +32,7 @@ _Empathy map made by Diana Silva_
 
 
 * _Empathy map made by José Fuentes_
+
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/42990459-2d52-4c72-ad85-c2f801df4f7f)
 
 <Espacio para un empathy map>
