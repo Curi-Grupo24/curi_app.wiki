@@ -33,8 +33,6 @@ map should correspond to a different prospective user. You should answer each qu
 
 * _Empathy map made by José Fuentes_ ( Empathy map about a student who also wants to give and receive tutorships ).
 
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/42990459-2d52-4c72-ad85-c2f801df4f7f)
-
 * _Empathy map made by Boris Reyes_
 
 <Espacio para un empathy map>
@@ -42,11 +40,8 @@ map should correspond to a different prospective user. You should answer each qu
 [EMPATHY MAPS BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 
 ## YX personas
-
-You must identify YX personas following the guidelines explained
-in the C2 workshop. Describe each one of them. You must use the template
-provided by the course.
-2 personas at least for groups of 3, 4, 5, 
+_Empathy map about a student in his last years who also wants to give and receive tutorships he likes doing tutorships because they help me stay updated on the topics he likes plus he likes helping people so he can satisfy both things by doing tutorships, but he also is a student so he wants to graduate and this can only be achieved by passing his exams and understanding the topics. He has also identified that there are certain things that as an independent tutor he struggles with such as places that are usually hard to reserve and there is a lack of material to teach students probably his biggest difficulty is getting students to know him as a tutor. As a student he has identified problems such as searching for tutors is a hard job and most of the time there is no material to study from. About he's technical abilities we can say that he has great communication skills, can give excellent tutorships, and has experience with phones._
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/42990459-2d52-4c72-ad85-c2f801df4f7f)
 
 ## Solution of the problem selected
 You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
