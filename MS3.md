@@ -17,7 +17,7 @@ To address this issue and give some smart features, we initially divided potenti
 
 [BRAINSTORM BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 
-## The decision process
+## The Decision Process
 
 As we described before we identified a challenge in the university system related to the difficulty of finding mentorship or monitoring spaces, commonly known as "Monitorias." To address this issue and give some smart features, we initially divided potential solutions into two categories, considering the perspectives of both possible actors in the app (students and tutors). We conducted a 15 minute brainstorming session where each team member generated ideas for improving the student's experience, this phase, called divergence, was followed by a process called Converge where we identifyed common themes among the ideas and grouped them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
 
@@ -27,7 +27,7 @@ Phases of the Brainstorming:
 * diverge: A 15 minute brainstorming session where each team member generated ideas for improving the student's experience.
 * Converge: Identifying common themes among the ideas and grouping them accordingly. Subsequently, each team member voted on the three most promising idea clusters and synthesized the selected groups of ideas into a cohesive solution.
 
-[https://miro.com/app/board/uXjVNxUR5f4=/](PROBLEM/SOLUTION DESCRIPTION)
+[DECISION PROCESS BOARD](https://miro.com/app/board/uXjVNxUR5f4=/)
 
 ## XY empathy maps
 
