@@ -21,26 +21,12 @@ You have to include a Problems-Alternative-Solutions (PAS) diagram in your repor
 
 | Problem                             | Alternaive                                                                                                                                         | Solution                                                                                                                                                                                                              |
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Find tutor                          | *   ask friends
-    
-*   Ask on "cbu's que deberían meter"
-    
-*   wait for a uniandes spot as Cupitaller to have available dates                 | A section of the app that regards just one class where you can see the available tutors and their califfications on the app.                                                                                          |
-| Find student                        | *   keep looking on "cbu''s que deberían meter" for someone in need
-    
-*   wait for a friend to tell me he knows someone in need                 | A section of the class where the person is a monitor so that way we could see the students that are seeking a tutorship, and how it went and if the thing they are requiring is the one the tutor has expertise.      |
-| Set prices                          | *   Talk about it before the tutorship
-    
-*   Negociate the price after the tutorship was completed                                              | We wanted to have on the tutors profile the prices they currently have, and also for each tutorship we wold like to have the space to set the price in case it is different from the ones they have on their profile. |
-| Pay for the tutorship               | *   cash, but it is not always available.
-    
-*   Nequi,but it is not always available.                                                           | We would like to offer an integration with nequi, or have an available wallet o pay for the tutorship beforehand.                                                                                                     |
-| Set Schedule                        | *   talk about the desire schedule via chat or in person if that is the case. Then hope to show up to thetutorship.
-    
-*   Schedule via outlook. | We offer the opportunity to set a tutorship, and we also wanted to have the opportunity to schedule it on the app to be able to see the available dates and the ones already scheduled.                               |
-| Fiind spaces to have the tutoriship | *   virtual ones made on discord
-    
-*   spend some time searching for an available desk to sit and have the tutorship                            | As we need to have an integration with a sensor of the phone we wold like to have a designated space on the university so that way by entering that space you hve to sign to your tutorship by reading an NFC tag.    |
+| Find tutor                          | Ask friends, Ask on "cbu's que deberían meter" wait for an uniandes spot as Cupitaller to have available dates                 | A section of the app that regards just one class where you can see the available tutors and their califfications on the app.                                                                                          |
+| Find student                        | keep looking on "cbu''s que deberían meter" for someone in need, wait for a friend to tell me he knows someone in need                 | A section of the class where the person is a monitor so that way we could see the students that are seeking a tutorship, and how it went and if the thing they are requiring is the one the tutor has expertise.      |
+| Set prices                          | Talk about it before the tutorship, Negociate the price after the tutorship was completed                                              | We wanted to have on the tutors profile the prices they currently have, and also for each tutorship we wold like to have the space to set the price in case it is different from the ones they have on their profile. |
+| Pay for the tutorship               | Cash, but it is not always available. Nequi, but it is not always available.                                                           | We would like to offer an integration with nequi, or have an available wallet o pay for the tutorship beforehand.                                                                                                     |
+| Set Schedule                        | Talk about the desire schedule via chat or in person if that is the case. Then hope to show up to thetutorship. Schedule via outlook. | We offer the opportunity to set a tutorship, and we also wanted to have the opportunity to schedule it on the app to be able to see the available dates and the ones already scheduled.                               |
+| Fiind spaces to have the tutoriship | virtual ones made on discord, spend some time searching for an available desk to sit and have the tutorship                            | As we need to have an integration with a sensor of the phone we wold like to have a designated space on the university so that way by entering that space you hve to sign to your tutorship by reading an NFC tag.    |
 
 ## Context Canvas
 You have to provide a Context Canvas for the selected problem.
