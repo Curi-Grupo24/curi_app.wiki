@@ -1,4 +1,4 @@
-# Description of the problems and the proposed solution (MUST)
+# Description of the problems and the proposed solution
 ### Problem selected
 
 The challenge lies in facilitating informal tutoring sessions, known as "Tutorships" within university environments. These sessions, conducted by knowledgeable students, offer short classes to peers in need of academic support. However, the current method of discovering such opportunities is inefficient. Typically spread through word-of-mouth or scattered Facebook group inquiries, finding suitable tutors or students seeking assistance proves cumbersome. Additionally, establishing fair compensation and reaching mutual agreement between both parties present further obstacles. The primary issue revolves around the difficulty of efficiently connecting tutors with students within the university community.
