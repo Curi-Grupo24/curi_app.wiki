@@ -16,8 +16,6 @@ This platform aims to simplify and optimize the process of finding and offering 
 ## Personas
 You have to add 1 extra persona (It must be an analytics persona) for the problem. An analytic persona is different from a perspective user.
 
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/ad6912fe-b58b-417f-b750-9c1fc0459bb7)
-
 
 ## PAS
 You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. At least 6 for the groups of 3
