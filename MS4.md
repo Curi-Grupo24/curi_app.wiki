@@ -36,21 +36,26 @@ You have to provide a Context Canvas for the selected problem.
 ## Business questions
 
 You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:
+
 * Type 1: 1 question
-> Pregunta 1
+> How often the app does not makes the reservation of a confirmed tutorship on the tutors schedule?
+
 * Type 2: 4 questions
-> Pregunta 1
-> Pregunta 2
-> Pregunta 3
-> Pregunta 4
+> What is the mean of clicks a person does to schedule a tutorship?
+> What is the average usage of the app per user for a month?
+> How many people unistalled the App after one tutorship?
+> How many PQRS are posted each week?
+
 * Type 3: 3 questions
 > Pregunta 1
 > Pregunta 2
 > Pregunta 3
+
 * Type 4: 1 question
-> Pregunta 1
+> How many transactions are being made by the users via our system per month?
+
 * Type 5: 1 question
-> Pregunta 1
+> How many times did the user searched for the same tutorship on the same schedule?
 
 ## VD Map
 
