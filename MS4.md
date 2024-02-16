@@ -9,6 +9,8 @@ We propose an application designed to streamline the process of connecting stude
 
 Furthermore, students have the option to enroll as tutors themselves. They can showcase their tutoring experience, indicate when they last took the course, highlight their areas of expertise, and thereby increase their visibility to potential students seeking assistance.
 
+A key feature we thought could be interesting for the app but may not be included on the mvp is the integration of a convenient in-app payment system. This feature allows for easy financial transactions, providing students with a digital wallet to manage payments for tutorship sessions. By incorporating this payment functionality, the entire process is streamlined, offering a hassle-free experience for both students and tutors.
+
 This platform aims to simplify and optimize the process of finding and offering tutorships, fostering a collaborative learning environment within the university community.
 
 ## Personas
