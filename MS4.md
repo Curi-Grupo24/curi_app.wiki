@@ -42,8 +42,11 @@ You have to deliver 10 business questions. It must have at least the specified n
 
 * Type 2: 4 questions
 > What is the mean of clicks a person does to schedule a tutorship?
+>
 > What is the average usage of the app per user for a month?
+>
 > How many people unistalled the App after one tutorship?
+>
 > How many PQRS are posted each week?
 
 * Type 3: 3 questions
