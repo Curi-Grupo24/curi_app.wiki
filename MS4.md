@@ -1,5 +1,15 @@
 # Description of the problems and the proposed solution (MUST)
-You have to write two short descriptions, one for the problem selected and the other for the proposed solution. 
+### Problem selected
+
+The challenge lies in facilitating informal tutoring sessions, known as "Tutorships" within university environments. These sessions, conducted by knowledgeable students, offer short classes to peers in need of academic support. However, the current method of discovering such opportunities is inefficient. Typically spread through word-of-mouth or scattered Facebook group inquiries, finding suitable tutors or students seeking assistance proves cumbersome. Additionally, establishing fair compensation and reaching mutual agreement between both parties present further obstacles. The primary issue revolves around the difficulty of efficiently connecting tutors with students within the university community.
+
+### Proposed solution
+
+We propose an application designed to streamline the process of connecting students with tutors, known as "Tutorships," within university settings. Students can register their current semester's courses, enabling them to browse for available tutors, seek assistance, and set important upcoming dates for notifications. Additionally, they can view tutor ratings to make informed decisions. After completing a tutorship session, students can provide feedback to enhance the overall process.
+
+Furthermore, students have the option to enroll as tutors themselves. They can showcase their tutoring experience, indicate when they last took the course, highlight their areas of expertise, and thereby increase their visibility to potential students seeking assistance.
+
+This platform aims to simplify and optimize the process of finding and offering tutorships, fostering a collaborative learning environment within the university community.
 
 ## Personas
 You have to add 1 extra persona (It must be an analytics persona) for the problem. An analytic persona is different from a perspective user.
