@@ -74,3 +74,4 @@ You must provide a VD Map. It must display all the 10 business questions (previo
 ![VD-Map drawio](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/485af6b5-46cf-4ec5-962e-1c9f880b288c)
 
 
+[VD-MAP](https://drive.google.com/file/d/1oyeAFum0k6mhuryFodyTd0itgp1KDnC6/view?usp=sharing )
