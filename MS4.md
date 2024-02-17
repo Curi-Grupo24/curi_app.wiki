@@ -34,6 +34,9 @@ You have to include a Problems-Alternative-Solutions (PAS) diagram in your repor
 ## Context Canvas
 You have to provide a Context Canvas for the selected problem.
 “The content of the CC is specified in class/slides/book.”
+<img width="1503" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/233f6046-5d05-4e8e-a75a-bf0796c87ecf">
+
+[[CONTEXT CANVAS]](https://drive.google.com/file/d/1ILc-3jWAGSJAkKFkUpJd0n0Pi8_S6KcY/view?usp=sharing)
 
 ## Business questions
 
