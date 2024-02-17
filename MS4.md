@@ -70,3 +70,5 @@ This is the context canvas for the selected problem
 ## VD Map
 
 You must provide a VD Map. It must display all the 10 business questions (previously defined). The data sources used must be obtainable through the designed solution or must be publicly available.
+
+![VD-Map drawio](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/53388816-7d6f-4a81-8641-a409ddcf86d1)
