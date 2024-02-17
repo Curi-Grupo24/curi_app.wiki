@@ -14,13 +14,13 @@ A key feature we thought could be interesting for the app but may not be include
 This platform aims to simplify and optimize the process of finding and offering tutorships, fostering a collaborative learning environment within the university community.
 
 ## Personas
-You have to add 1 extra persona (It must be an analytics persona) for the problem. An analytic persona is different from a perspective user.
+The persona listed below is an analytic persona, an analytic persona is different from a perspective user.
 
 <img width="699" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/aaa1c65b-c4d4-40f2-88bd-34cf74bfac58">
 
 
 ## PAS
-You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. At least 6 for the groups of 3
+Problems-Alternative-Solutions (PAS). At least 6 for the groups of 3.
 
 | Problem                             | Alternaive                                                                                                                                         | Solution                                                                                                                                                                                                              |
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -32,7 +32,7 @@ You have to include a Problems-Alternative-Solutions (PAS) diagram in your repor
 | Fiind spaces to have the tutoriship | virtual ones made on discord, spend some time searching for an available desk to sit and have the tutorship                            | As we need to have an integration with a sensor of the phone we wold like to have a designated space on the university so that way by entering that space you hve to sign to your tutorship by reading an NFC tag.    |
 
 ## Context Canvas
-You have to provide a Context Canvas for the selected problem.
+This is the context canvas for the selected problem
 “The content of the CC is specified in class/slides/book.”
 <img width="1503" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/233f6046-5d05-4e8e-a75a-bf0796c87ecf">
 
@@ -40,7 +40,7 @@ You have to provide a Context Canvas for the selected problem.
 
 ## Business questions
 
-You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:
+10 business questions, listed bellow:
 
 * Type 1: 1 question
 > How often the app does not makes the reservation of a confirmed tutorship on the tutors schedule?
