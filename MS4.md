@@ -52,7 +52,7 @@ You have to deliver 10 business questions. It must have at least the specified n
 >
 > How many times users enter the aplication through the application notifications?
 >
-> How many PQRS are posted each week?
+> How long does a user take to fill out the tutorship review?
 
 * Type 3: 3 questions
 > How many times did the user opened and closed the App while waiting for his/her tutorship?
