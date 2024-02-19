@@ -1,8 +1,9 @@
-# Selected problem
+# Description of the problem, the proposed solution, the revenue model, and the value proposal of the solution
+### Selected problem
 
 Describe the selected problem. 
 
-# Proposed solution
+### Proposed solution
 
 Describe the proposed solution.
 
