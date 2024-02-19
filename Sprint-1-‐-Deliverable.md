@@ -77,6 +77,17 @@ Describe XY empathy maps for your problem. You must
 include an answer for the Thinks, Sees, Feels, and Does sections relating
 each answer to the problems that were chosen. At least 3 empathy maps in total for the group of 4 and 3.
 
+* _Empathy map made by Diana Silva_ ( Empathy map about a student who is seeking tutorships or having answers on his classes inquiries )
+
+<img width="783" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/eb7e3754-ae18-4dc0-b5c5-1d81d6ebc710">
+
+* _Empathy map made by José Fuentes_ ( Empathy map about a student who also wants to give and receive tutorships ).
+
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/dee3c8b6-47fc-4ac5-b6d0-34308128032d)
+
+* _Empathy map made by Boris Reyes_ (Empathy map of a sutudent who takes and gives tutorships)
+<img width="736" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/c1da6d42-971c-44e5-ba69-4903fcac1a2d">
+
 # Business Questions
 
 Provide a total of 14 business questions using the following
