@@ -50,7 +50,26 @@ This is the context canvas for the selected problem
 
 Describe XZ personas for your problem. Each persona description should include at least: You must use
 the template provided by the course. At least 2 prospective personas and an Analytics personas in total
-for the group of 5, 4, and 3. 
+for the group of 5, 4, and 3.
+
+### Prospective personas:
+
+##### Persona 1:
+
+Persona made out of a student in his last years who also wants to give and receive tutorships he likes doing tutorships because they help me stay updated on the topics he likes plus he likes helping people so he can satisfy both things by doing tutorships, but he also is a student so he wants to graduate and this can only be achieved by passing his exams and understanding the topics. He has also identified that there are certain things that as an independent tutor he struggles with such as places that are usually hard to reserve and there is a lack of material to teach students probably his biggest difficulty is getting students to know him as a tutor. As a student he has identified problems such as searching for tutors is a hard job and most of the time there is no material to study from. About his technical abilities, we can say that he has great communication skills, can give excellent tutorships, and has experience with phones._
+
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/42990459-2d52-4c72-ad85-c2f801df4f7f)
+
+##### Persona 2:
+
+The persona is made of a student who is worried about his grades and he is not able to find the slots available to ask the questions he has and the professor takes too much time to answer his questions. He wants to have a good grade in science classes as he is not on a science career and the topics are more difficult to address than the ones in his field. He wants to have flexibility on his schedule and someone who answers his questions quickly, but does not know who to ask or where to find help other than his professor._
+
+<img width="664" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/b4bbcad8-6779-4ec1-abab-5f90bd2e5b94">
+
+### Analytics Persona:
+
+<img width="699" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/aaa1c65b-c4d4-40f2-88bd-34cf74bfac58">
+
 
 # Empathy maps
 
