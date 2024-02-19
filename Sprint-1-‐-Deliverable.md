@@ -7,11 +7,11 @@ Describe the selected problem.
 
 Describe the proposed solution.
 
-# Revenue model
+### Revenue model
 
 Describe the revenue model.
 
-# Value proposal
+### Value proposal
 
 Describe the value proposal.
 
