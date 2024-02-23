@@ -48,10 +48,6 @@ This is the context canvas for the selected problem
 
 # Personas
 
-Describe XZ personas for your problem. Each persona description should include at least: You must use
-the template provided by the course. At least 2 prospective personas and an Analytics personas in total
-for the group of 5, 4, and 3.
-
 ### Prospective personas:
 
 ##### Persona 1:
