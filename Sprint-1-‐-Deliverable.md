@@ -64,9 +64,13 @@ Persona made out of a student in his last years who also wants to give and recei
 
 The persona is made of a student who is worried about his grades and he is not able to find the slots available to ask the questions he has and the professor takes too much time to answer his questions. He wants to have a good grade in science classes as he is not on a science career and the topics are more difficult to address than the ones in his field. He wants to have flexibility on his schedule and someone who answers his questions quickly, but does not know who to ask or where to find help other than his professor._
 
+Quitar colores para que se vean iguales:
+
 <img width="664" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/b4bbcad8-6779-4ec1-abab-5f90bd2e5b94">
 
 ### Analytics Persona:
+
+Cambiar motivacion analitics persona
 
 <img width="699" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/aaa1c65b-c4d4-40f2-88bd-34cf74bfac58">
 
@@ -116,7 +120,7 @@ e. At least 2 type 5 questions.
 >
 > How many times users enter the aplication through the application notifications?
 >
-> How long does a user take to fill out the tutorship review?
+> How long does a user take to fill out the tutorship review? - cambiar
 
 * Type 3: 3 questions
 > How many times did the user opened and closed the App while waiting for his/her tutorship?
@@ -137,6 +141,7 @@ display all 14 business questions, and the data sources used on it must be
 obtainable through the designed solution or are publicly available. This task
 will also be graded considering the quality of the provided business
 questions.
+Agregar las 4 preguntas extras
 ![VD-Map drawio](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/485af6b5-46cf-4ec5-962e-1c9f880b288c)
 
 # Functional scenarios
