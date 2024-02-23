@@ -25,9 +25,6 @@ Describe the value proposal.
 
 # PAS structure
 
-Describe your problem with the YX PAS structure.
-At least 6 PAS for the group of 3.
-
 | Problem                             | Alternaive                                                                                                                                         | Solution                                                                                                                                                                                                              |
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Find tutor                          | Ask friends, Ask on "cbu's que deberían meter" wait for an uniandes spot as Cupitaller to have available dates                 | A section of the app that regards just one class where you can see the available tutors and their califfications on the app.                                                                                          |
@@ -71,10 +68,6 @@ The persona is made of a student who is worried about his grades and he is not a
 
 
 # Empathy maps
-
-Describe XY empathy maps for your problem. You must
-include an answer for the Thinks, Sees, Feels, and Does sections relating
-each answer to the problems that were chosen. At least 3 empathy maps in total for the group of 4 and 3.
 
 * _Empathy map made by Diana Silva_ ( Empathy map about a student who is seeking tutorships or having answers on his classes inquiries )
 
@@ -134,12 +127,6 @@ each answer to the problems that were chosen. At least 3 empathy maps in total f
 
 # VD Map
 
-Provide a VD Map for your solution. The VD Map must
-display all 14 business questions, and the data sources used on it must be
-obtainable through the designed solution or are publicly available. This task
-will also be graded considering the quality of the provided business
-questions.
-Agregar las 4 preguntas extras
 ![VD-Map drawio](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/485af6b5-46cf-4ec5-962e-1c9f880b288c)
 
 # Functional scenarios
