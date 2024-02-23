@@ -66,13 +66,12 @@ The persona is made of a student who is worried about his grades and he is not a
 
 Quitar colores para que se vean iguales:
 
-<img width="664" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/b4bbcad8-6779-4ec1-abab-5f90bd2e5b94">
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/eadcb751-9370-4e04-b06f-fbbb9c635b4c)
 
 ### Analytics Persona:
 
-Cambiar motivacion analitics persona
 
-<img width="699" alt="image" src="https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/aaa1c65b-c4d4-40f2-88bd-34cf74bfac58">
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/9cdca31f-257b-4727-a4d8-b023a90d3141)
 
 
 # Empathy maps
