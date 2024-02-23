@@ -104,6 +104,32 @@ d. At least 2 type 4 questions.
 
 e. At least 2 type 5 questions.
 
+10 business questions, listed bellow:
+
+* Type 1: 1 question
+> How often the app does not makes the reservation of a confirmed tutorship on the tutors schedule?
+
+* Type 2: 4 questions
+> What is the mean of clicks a person does to schedule a tutorship?
+>
+> What is the average usage of the app per user for a month?
+>
+> How many times users enter the aplication through the application notifications?
+>
+> How long does a user take to fill out the tutorship review?
+
+* Type 3: 3 questions
+> How many times did the user opened and closed the App while waiting for his/her tutorship?
+>
+> Which filter is the most being used at searching for tutors?
+>
+> Which of the classes has the most traffic of Tutorships?
+
+* Type 4: 1 question
+> How many transactions are being made by the users via our system per month?
+
+* Type 5: 1 question
+> How many times did the user searched for the same tutorship on the same schedule?
 # VD Map
 
 Provide a VD Map for your solution. The VD Map must
