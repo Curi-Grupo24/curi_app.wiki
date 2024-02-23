@@ -110,6 +110,8 @@ each answer to the problems that were chosen. At least 3 empathy maps in total f
 > How many times do users enter the application through the application notifications?
 >
 > What is the average time from the user paying for the service to getting his payment confirmed?
+>
+> How much time has passed since the user booked that math mentorship?
 
 * Type 3: 4 questions
 
@@ -119,7 +121,7 @@ each answer to the problems that were chosen. At least 3 empathy maps in total f
 >
 > Which of the classes has the most traffic of Tutorships?
 >
-> How much time has passed since the user booked that math mentorship?
+> Which hour is the most scheduled?
 
 * Type 4: 2 question
 
@@ -131,7 +133,7 @@ each answer to the problems that were chosen. At least 3 empathy maps in total f
 
 > How many times did the user search for the same tutorship on the same schedule?
 >
->
+> How many bugs are being reported from the schedule feature?
 
 # VD Map
 
