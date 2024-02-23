@@ -17,7 +17,7 @@ Describe the proposed solution.
 
 ### Revenue model
 
-As a team, we choose as our revenue model a _**commission for a service**_. This model is an arrangement where our platform charges a percentage or flat fee from the earnings of the tutors for each transaction facilitated through the platform. The commission received will be the primary source of revenue for the platform, and will support the ongoing development and maintenance of the service. The commission will be deducted by the platform from the total payment made by the student to the tutor, and the remaining amount is then disbursed to the tutor.
+As a team, we choose as our revenue model a _**commission for a service**_ type of model. This model is an arrangement where our platform charges a percentage or flat fee from the earnings of the tutors for each transaction facilitated through the platform. The commission received will be the primary source of revenue for the platform, and will support the ongoing development and maintenance of the service. The commission will be deducted by the platform from the total payment made by the student to the tutor, and the remaining amount is then disbursed to the tutor.
 
 ### Value proposal
 
