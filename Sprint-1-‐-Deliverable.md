@@ -95,19 +95,6 @@ each answer to the problems that were chosen. At least 3 empathy maps in total f
 
 # Business Questions
 
-Provide a total of 14 business questions using the following
-restrictions (This is evaluated in the Wiki):
-
-a. At least 2 type 1 questions.
-
-b. At least 4 type 2 questions.
-
-c. At least 4 type 3 questions.
-
-d. At least 2 type 4 questions.
-
-e. At least 2 type 5 questions.
-
 10 business questions, listed bellow:
 
 * Type 1: 2 question
