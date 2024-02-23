@@ -110,30 +110,44 @@ e. At least 2 type 5 questions.
 
 10 business questions, listed bellow:
 
-* Type 1: 1 question
-> How often the app does not makes the reservation of a confirmed tutorship on the tutors schedule?
+* Type 1: 2 question
+
+> How often the app does not make the reservation of a confirmed tutorship on the tutor's schedule?
+>
+> How many crashes are reported in a week?
 
 * Type 2: 4 questions
+
 > What is the mean of clicks a person does to schedule a tutorship?
 >
 > What is the average usage of the app per user for a month?
 >
-> How many times users enter the aplication through the application notifications?
+> How many times do users enter the application through the application notifications?
 >
-> How long does a user take to fill out the tutorship review? - cambiar
+> What is the average time from the user paying for the service to getting his payment confirmed?
 
-* Type 3: 3 questions
-> How many times did the user opened and closed the App while waiting for his/her tutorship?
+* Type 3: 4 questions
+
+> How many times did the user open and close the App while waiting for his/her tutorship?
 >
-> Which filter is the most being used at searching for tutors?
+> Which filter is the most used for searching for tutors?
 >
 > Which of the classes has the most traffic of Tutorships?
+>
+> How much time has passed since the user booked that math mentorship?
 
-* Type 4: 1 question
+* Type 4: 2 question
+
 > How many transactions are being made by the users via our system per month?
+>
+> What is the most scheduled tutorship of the month?
 
-* Type 5: 1 question
-> How many times did the user searched for the same tutorship on the same schedule?
+* Type 5: 2 question
+
+> How many times did the user search for the same tutorship on the same schedule?
+>
+>
+
 # VD Map
 
 Provide a VD Map for your solution. The VD Map must
@@ -148,7 +162,7 @@ Agregar las 4 preguntas extras
 
 Provide FS functional scenarios for your solution. These
 scenarios are described using the book’s framework (user action, system
-response and execution context). At least 6 functional scenarios for the group of 3.
+response, and execution context). At least 6 functional scenarios for the group of 3.
 
 
 
@@ -156,5 +170,5 @@ response and execution context). At least 6 functional scenarios for the group o
 
 Provide QS quality scenarios for your solution. These
 scenarios are described with the book’s framework in mind (scenario name,
-quality attributes, app status and context, changes in the context and
+quality attributes, app status and context, changes in the context, and
 system reaction). At least 6 quality scenarios for the group of 3.
