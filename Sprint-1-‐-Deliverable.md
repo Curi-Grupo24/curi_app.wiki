@@ -67,7 +67,7 @@ The persona is made of a student who is worried about his grades and he is not a
 
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/eadcb751-9370-4e04-b06f-fbbb9c635b4c)
 
-### Analytics Persona:
+##### Analytics Persona:
 
 
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/9cdca31f-257b-4727-a4d8-b023a90d3141)
