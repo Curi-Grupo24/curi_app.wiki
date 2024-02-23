@@ -144,6 +144,8 @@ Provide FS functional scenarios for your solution. These
 scenarios are described using the book’s framework (user action, system
 response and execution context). At least 6 functional scenarios for the group of 3.
 
+![VD-Map drawio](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/485af6b5-46cf-4ec5-962e-1c9f880b288c)
+
 # Quality scenarios
 
 Provide QS quality scenarios for your solution. These
