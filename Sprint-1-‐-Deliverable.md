@@ -64,7 +64,6 @@ Persona made out of a student in his last years who also wants to give and recei
 
 The persona is made of a student who is worried about his grades and he is not able to find the slots available to ask the questions he has and the professor takes too much time to answer his questions. He wants to have a good grade in science classes as he is not on a science career and the topics are more difficult to address than the ones in his field. He wants to have flexibility on his schedule and someone who answers his questions quickly, but does not know who to ask or where to find help other than his professor._
 
-Quitar colores para que se vean iguales:
 
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/eadcb751-9370-4e04-b06f-fbbb9c635b4c)
 
