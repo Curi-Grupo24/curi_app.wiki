@@ -138,9 +138,11 @@ The persona is made of a student who is worried about his grades and he is not a
 
 # Functional scenarios
 
-Provide FS functional scenarios for your solution. These
-scenarios are described using the book’s framework (user action, system
-response, and execution context). At least 6 functional scenarios for the group of 3.
+| user action                                                                                                                    | system response                                                                                                                                    | execution context                                                 |
+|--------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
+| I want to search for tutorships on the classes I am seeing so that I can organize my schedule, ask questions and pass my exams | The person enrolls to a class and searchs for tutors on each class also he would be able to filter. (Swiping on the app                            | Swiping on the app                                                |
+| I want to be able to set the classes where I can be tutor and set my prices and the topics I have expertise in.                | The person enrolls as a tutor and sets his information in his tutor profile, for him to be visible in the classes he would like to give tutorships | entering his information on text fields while setting his profile |
+
 
 
 
