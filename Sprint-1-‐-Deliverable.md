@@ -106,8 +106,6 @@ The persona is made of a student who is worried about his grades and he is not a
 >
 > How many times do users enter the application through the application notifications?
 >
-> What is the average time from the user paying for the service to getting his payment confirmed?
->
 > How much time has passed since the user booked that math mentorship?
 
 * Type 3: 4 questions
