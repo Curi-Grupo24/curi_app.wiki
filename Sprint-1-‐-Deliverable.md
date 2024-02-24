@@ -69,7 +69,9 @@ The persona is made of a student who is worried about his grades and he is not a
 
 ### Analytics Persona:
 
-##### Persona 1:
+##### Persona 3:
+
+Enola Holmes, a 31-year-old data science professional and current Ph.D. candidate at Stanford University, has redirected her career goals. Shes aiming to publish a pragmatic and impactful data science book. With a Master's degree in Computer Science and a background in mobile app development, Enola seeks to distill her expertise into a book that contributes substantively to the field. In order to acomplish it, she's wants to help the users of this mobile App to get better results out of their interactions by using the information collected by the App to improve its features.
 
 ![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/9cdca31f-257b-4727-a4d8-b023a90d3141)
 
