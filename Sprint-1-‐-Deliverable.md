@@ -132,7 +132,9 @@ The persona is made of a student who is worried about his grades and he is not a
 
 # VD Map
 
-![VD-Map drawio](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/485af6b5-46cf-4ec5-962e-1c9f880b288c)
+![VD-Map](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53950964/cda591af-dcca-4b61-b0c4-d71e369f5390)
+
+[VD-MAP](https://app.diagrams.net/#G1oyeAFum0k6mhuryFodyTd0itgp1KDnC6#%7B%22pageId%22%3A%22Co5nbBrR2NN09ta7Q-Ko%22%7D)
 
 # Functional scenarios
 
