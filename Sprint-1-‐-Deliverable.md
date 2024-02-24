@@ -141,7 +141,8 @@ The persona is made of a student who is worried about his grades and he is not a
 | I want to search for tutorships on the classes I am seeing so that I can organize my schedule, ask questions and pass my exams | The person enrolls to a class and searchs for tutors on each class also he would be able to filter.  | Swiping on the app                                                |
 | I want to be able to set the classes where I can be tutor and set my prices and the topics I have expertise in.                | The person enrolls as a tutor and sets his information in his tutor profile, for him to be visible in the classes he would like to give tutorships | entering his information on text fields while setting his profile |
 | As a Student with variable income I want to know how much a tutorship costs with a tutor so I can set the expectations of it, and also, select the tutors that align better with my money income | The student is going to have the posibility of having beforehand the price of a tutorship scheduling a tutorship. | tapping on the tutors profile, and tapping on the screen while scheduling a tutorship |
-
+| I want to be able to communicate with the tutor I want a tutorship with via chat to schedule and ask questions about the apointment. | The student selects a tutor and starts a chat with him.                             | Swipe and tap the chat. |
+| As a student I want to be able to pay by the app the tutorship so that way I know it has more possibility of not being cancelled.    | The student integrate the app with Nequi to be able to pay beforehand the tutorship | swipe and tap.          |
 
 
 # Quality scenarios
