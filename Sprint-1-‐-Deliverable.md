@@ -145,7 +145,7 @@ The persona is made of a student who is worried about his grades and he is not a
 | As a Student with variable income I want to know how much a tutorship costs with a tutor so I can set the expectations of it, and also, select the tutors that align better with my money income | The student is going to have the posibility of having beforehand the price of a tutorship scheduling a tutorship. | tapping on the tutors profile, and tapping on the screen while scheduling a tutorship |
 | I want to be able to communicate with the tutor I want a tutorship with via chat to schedule and ask questions about the apointment. | The student selects a tutor and starts a chat with him.                             | Swipe and tap the chat. |
 | As a student I want to be able to pay by the app the tutorship so that way I know it has more possibility of not being cancelled.    | The student integrate the app with Nequi to be able to pay beforehand the tutorship | swipe and tap.          |
-
+| As a Student and as a Tutor I want to receive a notification on my phone at the beginning of the day to be aware that I have a meeting that day. | Pop up notification on the phone with the notification of the tutorship. | See the pop-up notification |
 
 # Quality scenarios
 
