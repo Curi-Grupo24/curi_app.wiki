@@ -153,3 +153,4 @@ system reaction). At least 6 quality scenarios for the group of 3.
 
 # Ethics video:
 
+[Link to the Ethics video](https://youtu.be/RCrKqS4HoS4)
