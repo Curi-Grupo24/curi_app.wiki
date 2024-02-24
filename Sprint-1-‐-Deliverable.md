@@ -123,7 +123,7 @@ The persona is made of a student who is worried about his grades and he is not a
 
 > How many times did the user search for the same tutorship on the same schedule?
 >
-> How many bugs are being reported from the schedule feature?
+> How many bugs (understood as responses with statuscode !=200) are being reported on the schedule feature
 
 # VD Map
 
