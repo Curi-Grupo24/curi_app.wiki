@@ -154,6 +154,20 @@ scenarios are described with the book’s framework in mind (scenario name,
 quality attributes, app status and context, changes in the context, and
 system reaction). At least 6 quality scenarios for the group of 3.
 
+## Q.S. 1
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/30cb2d11-ebeb-45c2-8b9b-58eae7ac6cfb)
+
+## Q.S. 2
+
+## Q.S. 3
+
+## Q.S. 4
+
+## Q.S. 5
+
+## Q.S. 6
+
+
 # Ethics video:
 
 [Link to the Ethics video](https://youtu.be/RCrKqS4HoS4)
