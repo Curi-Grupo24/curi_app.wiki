@@ -21,7 +21,13 @@ As a team, we choose as our revenue model a _**commission for a service**_ type 
 
 ### Value proposal
 
+Value proposal for a student taking a tutorship:
+
 ![poster Value proposition canvas simple white](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/cb330c29-9bec-4ef9-b802-46c262091444)
+
+Value proposal for a student giving a tutoship:
+
+![poster Value proposition canvas simple white (1)](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/8d998fa1-ea9d-42cc-918d-1829980d406d)
 
 
 # PAS structure
