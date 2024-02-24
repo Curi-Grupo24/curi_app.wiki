@@ -155,18 +155,22 @@ quality attributes, app status and context, changes in the context, and
 system reaction). At least 6 quality scenarios for the group of 3.
 
 ## Q.S. 1
-![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/30cb2d11-ebeb-45c2-8b9b-58eae7ac6cfb)
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/85bebcd3-0a8e-4f62-9614-517db912064b)
 
 ## Q.S. 2
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/ae3d3773-aae5-4255-b59f-631c4d60e1a9)
 
 ## Q.S. 3
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/e0b83c9f-f967-46cd-ba8c-7ef7a9dce8bd)
 
 ## Q.S. 4
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/197e6961-38c6-45c6-8d1b-597554f3e5a5)
 
 ## Q.S. 5
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/414560f8-8bd7-454e-b7ee-9d5ee2c43f82)
 
 ## Q.S. 6
-
+![image](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/69730537/42562b6d-3738-459b-bf05-ecd372820dcb)
 
 # Ethics video:
 
