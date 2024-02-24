@@ -150,3 +150,6 @@ Provide QS quality scenarios for your solution. These
 scenarios are described with the book’s framework in mind (scenario name,
 quality attributes, app status and context, changes in the context, and
 system reaction). At least 6 quality scenarios for the group of 3.
+
+# Ethics video:
+
