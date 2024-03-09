@@ -38,6 +38,8 @@ Notifications:
 
 * Diana
 
+As it was needed, I setted the constants of the app on the Theme of flutter, and also on the folder core I added constants that we agreed on the UIKit for us to be able to follow good practices on our developement.
+
 Auth:
 
 The first glimpse of the app an user has is the authentication flow, in the design we setted a modal for selecting the university the user is located in, but as we talked on the group, the wise decision to make was to make it only for Los Andes university so we skipped this step for the MVP, we have the flow for login, register and changing password bellow:
@@ -46,7 +48,7 @@ https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/c613fa12-
 
 Enroll as a monitor:
 
-
+One of the main flows of the App is enrolling as a monitor, so, following the design, we implemented the following view:
 
 
 
