@@ -1,4 +1,5 @@
 ## Value Proposition
+At this point you have identified basic value proposition of your solution. Now, you have to complement it taking into account the following questions, How do the smart features help me to generate value?, How do the CAS features help me to generate value?
 
 ## Prototype
 
