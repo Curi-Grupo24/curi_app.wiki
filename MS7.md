@@ -1,6 +1,16 @@
 ## Value Proposition
 At this point you have identified basic value proposition of your solution. Now, you have to complement it taking into account the following questions, How do the smart features help me to generate value?, How do the CAS features help me to generate value?
 
+
+Value proposal for a student taking a tutorship:
+
+![poster Value proposition canvas simple white](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/cb330c29-9bec-4ef9-b802-46c262091444)
+
+Value proposal for a student giving a tutoship:
+
+![poster Value proposition canvas simple white (1)](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/8d998fa1-ea9d-42cc-918d-1829980d406d)
+
+
 ## Prototype
 
 At this point we created a basic prototype with hard coded information to set the UI Kit we already stablished, on this Figma file we setted the design of the app we are developing: [DESIGN FIGMA](https://www.figma.com/file/AnzUxsOm3KeZ3iSuGGuH6j/Moviles?type=design&node-id=0-1&mode=design&t=sjnMZdbe94OYJQHq-0)
