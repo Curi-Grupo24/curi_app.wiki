@@ -3,7 +3,7 @@ At this point you have identified basic value proposition of your solution. Now,
 
 ## Prototype
 
-At this point we created a basic prototype with ____ information to set the UI Kit we already stablished, on this Figma file we setted the design of the app we are developing: [DESIGN FIGMA](https://www.figma.com/file/AnzUxsOm3KeZ3iSuGGuH6j/Moviles?type=design&node-id=0-1&mode=design&t=sjnMZdbe94OYJQHq-0)
+At this point we created a basic prototype with hard coded information to set the UI Kit we already stablished, on this Figma file we setted the design of the app we are developing: [DESIGN FIGMA](https://www.figma.com/file/AnzUxsOm3KeZ3iSuGGuH6j/Moviles?type=design&node-id=0-1&mode=design&t=sjnMZdbe94OYJQHq-0)
 
 here are the views we worked on:
 
