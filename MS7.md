@@ -58,7 +58,12 @@ https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/c613fa12-
 
 Enroll as a monitor:
 
-One of the main flows of the App is enrolling as a monitor, so, following the design, we implemented the following view:
+One of the main flows of the App is enrolling as a monitor, so, following the design, we implemented the following view, we setted a button for entering the flow of enrolling as a monitor, even though the example we hardcoded already was a tutor, just to be able to access the flow:
+
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/04c2850e-2326-4f32-91fc-c5aa92fc36a2
+
+
 
 
 
