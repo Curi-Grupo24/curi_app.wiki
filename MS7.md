@@ -27,6 +27,11 @@ https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/991eee85-
 * Boris:
 
 Class List:
+As we have the acces to our classes, we want to be able to search for them in case we have a great amount of classes, as shown below:
+
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/8cdc5a20-9777-4004-a7e5-1a329d452e71
+
 
 
 Notifications:
@@ -35,6 +40,13 @@ Notifications:
 
 Auth:
 
+The first glimpse of the app an user has is the authentication flow, in the design we setted a modal for selecting the university the user is located in, but as we talked on the group, the wise decision to make was to make it only for Los Andes university so we skipped this step for the MVP, we have the flow for login, register and changing password bellow:
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/c613fa12-938a-4e83-92a4-13b9f5a7db33
+
 Enroll as a monitor:
+
+
+
 
 
