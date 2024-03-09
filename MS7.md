@@ -45,6 +45,12 @@ https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/8cdc5a20-
 
 
 Notifications:
+As we setted the notifications as one of the core functions of the app we developed the notifications flow, just as following:
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/b5d5eb42-e76a-410b-b5b4-99c1c1f3eb94
+
+
+
 
 * Diana
 
