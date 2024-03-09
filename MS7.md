@@ -1,6 +1,4 @@
 ## Value Proposition
-At this point you have identified basic value proposition of your solution. Now, you have to complement it by taking into account the following questions, How do the smart features help me to generate value?, How do the CAS features help me to generate value?
-
 
 We made a Value proposition canvas to understand, articulate, and continuously improve our value proposition. These include customer-centric thinking, strategic alignment, and innovation, that will, ultimately, contribute to the success and sustainability of our business. With this in mind is impossible to not include the smart features  because they can significantly enhance its value proposition by providing users with advanced capabilities, increased efficiency, and a better overall experience. These value proposition are also deeply tied to the PAS (Problem, Alternative, Solution), because it can be identifying the problems, Identify the Customer Needs with the alternative we can  understand the existing solution and opportunity to differentiate from the rivals and with the solution we can highlight the unique selling points with that in mind we modified the value proposition model to include both and expand more our model:
 
