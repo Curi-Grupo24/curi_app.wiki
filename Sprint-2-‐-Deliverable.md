@@ -1,46 +1,26 @@
+# Sprint 2
+
+We are at the outset of our mobile app implementation journey. Building upon the outcomes of Sprint 1, we are excited to share our progress in Sprint 2. Guided by the principles of design thinking, we have solidified our vision and objectives. In this Sprint, we unveil our decisions regarding architectural design and patterns, as well as our strategy for implementing the Analytics Engine. These choices lay the foundation for our features, including context-aware features and smart features, that uses some external services to provide authentication and let us respond some of our business questiosn.
+
 ## Business questions (BQs).
 
 List all the business questions that you will implement, in this sprint, with their respective type (and rationale if necessary). The implemented BQ should be part of the list you made for the Sprint 1 deliverable. (This is evaluated in the Wiki). Remember it is mandatory that the BQs must be implemented in the analytics system.
 Note 1: “If you received some feedback about it and you had to change some questions, please leave a comment about it.”
 Note 2: “You have to do this in order to enable the presentation of the Viva-Voce.”
 
-* Type 1: 2 question
-
-> How often the app does not make the reservation of a confirmed tutorship on the tutor's schedule?
->
-> How many crashes are reported in a week?
-
 * Type 2: 4 questions
-
-> What is the mean of clicks a person does to schedule a tutorship?
->
-> What is the average usage of the app per user for a month?
->
-> How many times do users enter the application through the application notifications?
->
 > How much time has passed since the user booked that math mentorship?
 
 * Type 3: 4 questions
-
-> How many times did the user open and close the App while waiting for his/her tutorship?
->
 > Which filter is the most used for searching for tutors?
->
-> Which of the classes has the most traffic of Tutorships?
->
 > Which hour is the most scheduled?
 
 * Type 4: 2 question
-
-> How many transactions are being made by the users via our system per month?
->
 > What is the most scheduled tutorship of the month?
 
 * Type 5: 2 question
-
 > How many times did the user search for the same tutorship on the same schedule?
->
-> How many bugs (understood as responses with statuscode !=200) are being reported on the schedule feature
+
 
 
 ## Analytics pipeline (AP)
