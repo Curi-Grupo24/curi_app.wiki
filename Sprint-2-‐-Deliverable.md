@@ -43,7 +43,7 @@ For our system architecture, we are having a Layered architecture which involves
 
 * **DAO:** We aare using Firestore as the data access mechanism. As DAO provides an abstract interface to interact with a specific type of database or persistence mechanism, Firestore DAOs encapsulates the logic of the CRUD, abstracting away the details of the Firestore API from the rest of the application.
 
-* **Fachade:** With the Facade pattern, we are simplifying the interaction between the presentation layer (UI) and the underlying business logic (Domain layer) of the dashboards access by providing an unified interface, so the users are not reaching till the Domain Layer as it is.
+* **Fachade:** With the Facade pattern, we are simplifying the interaction between the presentation layer (UI) and the underlying business logic (Domain layer) of the dashboards access by providing an interface, so the users are not reaching the Domain Layer as it is.
 
 ## List of implemented features (IF)
 
