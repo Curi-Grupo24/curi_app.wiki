@@ -32,6 +32,20 @@ As Firebase Analytics uses directly information from the NoSQL Database, we don'
 
 You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid. (This is evaluated in the Wiki)
 
+
+### System Architecture Design
+
+We are using Flutter as the base for our mobile App.
+
+### Design Patterns
+* **Repository:** This pattern let us managing data access. Divided into three layers (UI, Domain, Data), it ensures a clear separation of concerns. The UI layer handles user interaction, the Domain layer contains business logic, and the Data layer handle data storage and retrieval. By abstracting data access behind repositories, we can switch between different data sources (such as Firestore) without impacting the rest of the apps' code.
+
+* **Abstract Factory:** As we are having related objects while modeling our users, due to the possibility to be a tutor, a sutent, or both, we are using this pattern to modify some aspects using the User class interface.
+
+* **DAO:** We aare using Firestore as the data access mechanism. As DAO provides an abstract interface to interact with a specific type of database or persistence mechanism, Firestore DAOs encapsulates the logic of the CRUD, abstracting away the details of the Firestore API from the rest of the application.
+
+* **Fachade:** With the Facade pattern, we are simplifying the interaction between the presentation layer (UI) and the underlying business logic (Domain layer) of the dashboards access by providing an unified interface, so the users are not reaching till the Domain Layer as it is.
+
 ## List of implemented features (IF)
 
 1. User authentication with Firebase authentication
