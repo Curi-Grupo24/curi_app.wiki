@@ -30,14 +30,11 @@ As Firebase Analytics uses directly information from the NoSQL Database, we don'
 
 ## Architectural design (AD)
 
-You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid. (This is evaluated in the Wiki)
-
-
 ### System Architecture Design
 
 For our system architecture, we are having a Layered architecture which involves organizing the system into multiple layers, where each layer represents a different level of abstraction (UI, Domain, Data). By using this architectural system, we are ensuring the maintainability and modularity of our App making it easier to develop changes, new business rules and more.
 
-![Layered](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/69730537/52c699cc-eff9-40c1-9aa5-34a9131663e3)
+![Layered](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/69730537/3a1ec262-0d2c-4390-8a89-f6e8dd4c2746)
 
 ### Design Patterns
 * **Repository:** This pattern let us managing data access. Divided into three layers (UI, Domain, Data), it ensures a clear separation of concerns. The UI layer handles user interaction, the Domain layer contains business logic, and the Data layer handle data storage and retrieval. By abstracting data access behind repositories, we can switch between different data sources (such as Firestore) without impacting the rest of the apps' code.
