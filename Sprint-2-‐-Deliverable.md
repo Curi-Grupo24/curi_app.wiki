@@ -33,16 +33,13 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline. 
 You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid. (This is evaluated in the Wiki)
 
 ## List of implemented features (IF)
-b. 1 functionality that answers type 2 questions.
-c. 1 functionality that is context aware.
-d. 1 functionality that is considered smart features.
 
 1. User authentication with Firebase authentication
 2. Update profile picture using camera
-3. Create a Profile 
+3. Create a Profile
 4. See associated subjects
 5. Filter by subject
-> This feature answers "Which filter is the most used for searching for tutors?"
+> This feature answers "How much time has passed since the user booked that math mentorship?" type 2 question, defined into Sprint 1
 6. Firebase Firestore as external service connection
 
 ## Ethics video
