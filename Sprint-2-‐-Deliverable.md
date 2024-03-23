@@ -35,7 +35,9 @@ You should provide a complete architecture design that shows us the Architecture
 
 ### System Architecture Design
 
-We are using Flutter as the base for our mobile App.
+For our system architecture, we are having a Layered architecture which involves organizing the system into multiple layers, where each layer represents a different level of abstraction (UI, Domain, Data). By using this architectural system, we are ensuring the maintainability and modularity of our App making it easier to develop changes, new business rules and more.
+
+
 
 ### Design Patterns
 * **Repository:** This pattern let us managing data access. Divided into three layers (UI, Domain, Data), it ensures a clear separation of concerns. The UI layer handles user interaction, the Domain layer contains business logic, and the Data layer handle data storage and retrieval. By abstracting data access behind repositories, we can switch between different data sources (such as Firestore) without impacting the rest of the apps' code.
