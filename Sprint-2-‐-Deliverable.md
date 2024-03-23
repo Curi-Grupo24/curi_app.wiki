@@ -33,18 +33,17 @@ Describe and deliver a diagram of your design of your analytics stack/pipeline. 
 You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. To show these architecture design choices use as many diagrams as needed. Remember that all the artifacts should have a rationale that helps the reader understand the diagram. A diagram without rationale will not be valid. (This is evaluated in the Wiki)
 
 ## List of implemented features (IF)
-
-List all the features implemented in this sprint. (This is evaluated in the Wiki)
-Note 1: “You have to do this in order to enable the presentation of the Viva-Voce.”
-
-You must be able to present and justify all the implemented features. (This is evaluated in the Viva-Voce) You should at least implement per platform:
-a. 1 functionality that uses at least one sensor in the phone.
 b. 1 functionality that answers type 2 questions.
 c. 1 functionality that is context aware.
 d. 1 functionality that is considered smart features.
-e. 1 functionality that allows users authentication.
-f. 1 functionality that uses external services. (One functionality different form
-authentication should be connected to the backend).
+
+1. User authentication with Firebase authentication
+2. Update profile picture using camera
+3. Create a Profile 
+4. See associated subjects
+5. Filter by subject
+> This feature answers "Which filter is the most used for searching for tutors?"
+6. Firebase Firestore as external service connection
 
 ## Ethics video
 
