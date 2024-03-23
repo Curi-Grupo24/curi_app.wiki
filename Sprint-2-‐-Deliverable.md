@@ -1,4 +1,4 @@
-# Sprint 2
+## Introduction
 
 We are at the outset of our mobile app implementation journey. Building upon the outcomes of Sprint 1, we are excited to share our progress in Sprint 2. Guided by the principles of design thinking, we have solidified our vision and objectives. In this Sprint, we unveil our decisions regarding architectural design and patterns, as well as our strategy for implementing the Analytics Engine. These choices lay the foundation for our features, including context-aware features and smart features, that uses some external services to provide authentication and let us respond some of our business questiosn.
 
