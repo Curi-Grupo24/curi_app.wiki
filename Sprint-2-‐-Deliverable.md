@@ -4,26 +4,28 @@ We are at the outset of our mobile app implementation journey. Building upon the
 
 ## Business questions (BQs).
 
-List all the business questions that you will implement, in this sprint, with their respective type (and rationale if necessary). The implemented BQ should be part of the list you made for the Sprint 1 deliverable. (This is evaluated in the Wiki). Remember it is mandatory that the BQs must be implemented in the analytics system.
-Note 1: “If you received some feedback about it and you had to change some questions, please leave a comment about it.”
-Note 2: “You have to do this in order to enable the presentation of the Viva-Voce.”
+We selected some business questions formulated on Sprint 1. As we are using Flutter for our mobile App, and Firebase as an external service (Authentification), we saw an opportunity to use Firebase Analytics, that actually runs Google Analytics, as our pipeline letting us to have the data management and ETL in a single resource.
 
-* Type 2: 4 questions
-> How much time has passed since the user booked that math mentorship?
+### How much time has passed since the user booked that math mentorship? (Type 2)
 
-* Type 3: 4 questions
-> Which filter is the most used for searching for tutors?
-> Which hour is the most scheduled?
 
-* Type 4: 2 question
-> What is the most scheduled tutorship of the month?
+### Which filter is the most used for searching for tutors? (Type 3)
 
-* Type 5: 2 question
-> How many times did the user search for the same tutorship on the same schedule?
 
+### Which hour is the most scheduled? (Type 3)
+
+
+### What is the most scheduled tutorship of the month? (Type 4)
+
+
+### How many times did the user search for the same tutorship on the same schedule? (Type *)
 
 
 ## Analytics pipeline (AP)
+The Analitics pipeline gets the information from a Firestore database (NoSQL) and uses the Google Analytics functionalities to display concretized information using Firebase Dashboards.
+
+![Analytics Pipeline Diagram](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/69730537/10e6588a-9dc0-41f3-916e-52c724ef1e0d)
+
 
 Describe and deliver a diagram of your design of your analytics stack/pipeline. (This is evaluated in the Wiki)
 
