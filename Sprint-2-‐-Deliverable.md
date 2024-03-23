@@ -22,11 +22,11 @@ We selected some business questions formulated on Sprint 1. As we are using Flut
 
 ## Analytics pipeline (AP)
 
-The Analitics pipeline gets the information from a Firestore database (NoSQL) and uses the Google Analytics functionalities to display concretized information using Firebase Dashboards.
+The Analitics pipeline gets the information from a Firestore database (NoSQL) and uses the Google Analytics functionalities to display concretized information using Firebase Dashboards. Currently, answering the business questions, the data pipeline focuses on the schedule procedure, paying specially attention over the filters the users use while scheduling, and the courses with the most scheduled sessions.
 
 ![Analytics Pipeline Diagram](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/69730537/10e6588a-9dc0-41f3-916e-52c724ef1e0d)
 
-Describe and deliver a diagram of your design of your analytics stack/pipeline. (This is evaluated in the Wiki)
+As Firebase Analytics uses directly information from the NoSQL Database, we don't have to make an ETL (Extract, Transform, Load) procedure over the D.B. format, but over the information collected while the user interacts with the App. This information is collected by the Analytics service once the user is using the feature (the user enters the scheduling view and choose one of the filter options) so we can have details over the time (hour, minutes, seconds, location) and information about the courses he/she is looking for.
 
 ## Architectural design (AD)
 
@@ -36,9 +36,9 @@ You should provide a complete architecture design that shows us the Architecture
 
 1. User authentication with Firebase authentication
 2. Update profile picture using camera
-3. Create a Profile
-4. See associated subjects
-5. Filter by subject
+3. Profile management
+4. See associated courses
+5. Filter by course
 > This feature answers "How much time has passed since the user booked that math mentorship?" type 2 question, defined into Sprint 1
 6. Firebase Firestore as external service connection
 
