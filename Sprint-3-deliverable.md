@@ -48,6 +48,12 @@ Also, for making this usage of multi-threading we implemented a multi-bloc usage
 
 ## Caching strategy.
 
+As we decided to implement BLoC on our solution, it gives us a state manager that leaves some information on caché so that the information we need to store on caché and having it first handed is available and easy to manage, this is thanks to the States we manage on each bloc, also there is a Flutter Native usage of states on StatefullWidgets were the state we are in that widget is stored on cache.
+
+This is the way we use the states on BLoC:
+<img width="616" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/b32c6346-d68a-4a23-94ae-b57b8c12d83e">
+
+In this example we are emiting states that since they don't change they are going to be stored on caché, having that information stored there is so usefull, for example in the view of searching for a new class, or filtering them.
 
 
 ## All the features implemented.
