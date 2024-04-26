@@ -4,7 +4,7 @@ As it was not completeley implemented on the Sprint 2, we decided to fully imple
 
 | Question | Type | Visualization    | Explanation    | 
 | :---:   |  :---: | :---:            | :---: | 
-| What is the mean of clicks a person does to enroll as a tutor?  | 2   | Enroll as a tutor flow |  |
+| What is the mean of clicks a person does to enroll as a tutor?  | 2   | Enroll as a tutor flow questionnaire |  |
 | Was my class added to my classes list after adding it? |      2    |         |         |
 |was my application as tutor sended after applying as tutor?|      2    |         |         |
 |Is there any tutor that has rating above 4.0 on the class I want? |      2    |         |         |
@@ -28,6 +28,15 @@ As there is some information we do not require to get to our DB, we thought we c
 //fotito
 
 ## Multi-Thrading Strategies.
+
+The application uses concurrency to avoid blocking the main thread, as Flutter works as mono-Thread. This is implemented in the repositories implementation by using Future-async functions. This way, the application can complete other work while it waits for the results of this function. We use this type of functions on every repository implementation. This is an example of the way we used it:
+
+<img width="640" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/d5109d44-4219-4298-9844-d543d60ca3c4">
+
+<img width="528" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/65b7ddcb-6054-47d0-8bd9-3d741b68980e">
+
+
+Also, for making this usage of multi-threading we implemented a multi-bloc usage on the Home-Dashboard, that way we could see how the app is rendering loading each functionality separately:
 
 
 
