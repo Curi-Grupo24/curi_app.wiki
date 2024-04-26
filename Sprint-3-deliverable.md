@@ -57,3 +57,51 @@ In this example we are emiting states that since they don't change they are goin
 
 
 ## All the features implemented.
+
+As we implemented a considerable amount of features inside our app, we thought it could be better to organize them by flows, this were the flows we implemented and each functionality:
+
+### Auth Flow
+
+#### Login
+
+#### Register
+
+#### Forgot Password
+
+### Dashboard
+
+#### Student Classes
+
+#### Tutors Classes
+
+#### Load User Info
+
+### My Classes as Student
+
+#### Get My Classes
+
+#### Filter My classes
+
+#### Delete Class
+
+#### Search, Filter and Add new classes
+
+### Enroll As Monitor
+
+#### Search, Filter new Classes
+
+### Class Dashboard
+
+#### Get Favourite Tutors
+
+### Tutors List
+
+#### Filter Tutors of the class I am in
+
+### Chat
+
+#### Chat with a Tutor I selected
+
+### Profile
+
+#### Get user Information
