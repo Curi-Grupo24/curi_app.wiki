@@ -37,7 +37,7 @@ The application uses concurrency to avoid blocking the main thread, as Flutter w
 
 We are using a total of 83 Future-async functions on our app in 45 different files. We did use the most Future funtions as `Future<Either<dynamic, dynamic>>` that helped us to receive one of two states, either Successfull state being Right, or an error state being left, an example of the usage we did is bellow:
 
-<img width="760" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/0ac4f05a-1b88-4fa9-b0b3-46da7fb15adc">
+<img width="782" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/7e0a188f-7004-40ab-ba2f-d7f25cef0a9f">
 
 In this example of the _Forgot your password flow_ we are returning a Successfull State with a String in case we could send the e-mail of confirmation of changing the password or a state of Error with it's corresponding String that will later show to the user.
 //fotito.
