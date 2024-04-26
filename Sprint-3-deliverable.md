@@ -35,10 +35,11 @@ The application uses concurrency to avoid blocking the main thread, as Flutter w
 
 <img width="528" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/65b7ddcb-6054-47d0-8bd9-3d741b68980e">
 
+We are using a total of 83 Future-async functions on our app in 45 different files.
 
 Also, for making this usage of multi-threading we implemented a multi-bloc usage on the Home-Dashboard, that way we could see how the app is rendering loading each functionality separately:
 
-
+//videito
 
 ## Caching strategy.
 
