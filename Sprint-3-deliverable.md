@@ -127,7 +127,7 @@ As we implemented a considerable amount of features inside our app, we thought i
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/7181ba98-b177-42d0-ae29-c3bdd9f67351)
 
 
-### Enroll As Monitor
+### Enroll As Monitor Flow
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/b5afcc15-2424-4746-997d-72469ab9d130)
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/7d73a88b-b56d-4ea7-bcf5-6f454932c54f)
@@ -138,11 +138,6 @@ As we implemented a considerable amount of features inside our app, we thought i
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/388c3ae1-d31a-4b1d-bce2-6a8b091ec0cb)
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/020506f8-6139-43b8-8a36-626cf28c0757)
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/4b7cd060-66e4-4828-ad35-b4e719f5c535)
-
-
-
-
-
 
 #### Search, Filter new Classes
 
