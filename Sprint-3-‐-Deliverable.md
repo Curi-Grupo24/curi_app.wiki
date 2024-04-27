@@ -84,7 +84,7 @@ As we implemented a considerable amount of features inside our app, we thought i
 We have a Login with error manage, as if the user is connected to intenret or if he/she introduces badly their information, also we have a validator of the format of the e-mail.
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/d4ea1f12-ca0d-4f44-a6d2-abd5fff37189)
-
+[Login errors and successful flow video](https://photos.google.com/share/AF1QipNK_j2TFEkgimybCp6COSaKnMCg47vZ02UfGC0NEv8BM9pUaJewkADUDZqMYw5Xcg/photo/AF1QipNUyF2-NW3xpWZjlVbsVwyJYP62TzKGJW5RqTu2?key=ZVFGVmtHVlFWVmVLeW1LeGQ2ckxscDIwakk3YlpB)
 
 #### Register
 We implemented a register flow with error managinf if we had a problem of connectivity on the device, or we had a problem on the server, also each input has its error manager wether if it has not the correct format or if its missing to fill. We added a Tooltip for the user to know how to enter the password information or the e-mail information.
