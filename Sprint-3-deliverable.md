@@ -128,7 +128,19 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 
 ### Enroll As Monitor
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/bab6985d-fe65-4f20-a016-f7117d821b35)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/7d73a88b-b56d-4ea7-bcf5-6f454932c54f)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/37002743-5c44-4e13-a607-6d21285c13ea)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/b58dfdc4-e9ce-4585-82a2-0bd83d7c9007)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/1b44177b-b55d-49d8-b781-e0e6c0584b3e)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/5d2d5bb8-46a1-45dd-91a2-0bc23f2def3f)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/388c3ae1-d31a-4b1d-bce2-6a8b091ec0cb)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/020506f8-6139-43b8-8a36-626cf28c0757)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/4b7cd060-66e4-4828-ad35-b4e719f5c535)
+
+
+
 
 
 
