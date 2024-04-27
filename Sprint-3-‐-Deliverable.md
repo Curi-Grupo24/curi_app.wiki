@@ -2,15 +2,15 @@
 
 As it was not completeley implemented on the Sprint 2, we decided to fully implement the business questions for type 2 on this Sprint and the 3 other questions that we should answer, they are listed bellow.
 
-| Question | Type | Visualization    | Explanation    | 
+| Question | Type | Explanation | Visualization | 
 | :---:   |  :---: | :---:            | :---: | 
-| What is the mean of clicks a person does to enroll as a tutor?  |  2  | Enroll as a tutor flow questionnaire | To let the person know how long the process to enrol as a tutor is, the App shows how many steps are left till the process completition |
-| Was my class added to my classes list after adding it? |  2  |         | Focused on the daily usage of the App, the question let us provide the user appropriate fixes on bugs on the add class feature |
-|was my application as tutor sended after applying as tutor?|  2  |         | The validation process takes part away from the users view, the App displays the confirmation of the users application |
-| Is there any tutor that has rating above 4.0 on the class I want? |  2  |         | Each tutor has a rating based on his/her tutorships. When the profile of the tutor is visited, this rating is shared to the viwer |
-| What is the percentage of sessions taken that have not presented errors in the last week? | 1 |         | We need to be aware of the crashes the App presents, that is the reason we implemented Firebase Crashlytics to visualize the percentaje of sessions that has crashed per week |
-| Event with the highest number of users who have done it | 3 |         | An important part of how the users see our App is the way the main features are being used. We need to understand what are the priorities and what kind of features the clients are using the most to provide a better service out of this events (features)|
-| What devices is the App running from?  | 4 |         | Fragmentation is relevant for the App to get into a wide market. We use Firebase Analytics to get this information so we can provide support to a different Android OS versions |
+| What is the mean of clicks a person does to enroll as a tutor?  |  2  | To let the person know how long the process to enrol as a tutor is, the App shows how many steps are left till the process completition | Enroll as a tutor flow questionnaire |
+| Was my class added to my classes list after adding it? |  2  | Focused on the daily usage of the App, the question let us provide the user appropriate fixes on bugs on the add class feature |  |
+|was my application as tutor sended after applying as tutor?|  2  | The validation process takes part away from the users view, the App displays the confirmation of the users application |  |
+| Is there any tutor that has rating above 4.0 on the class I want? |  2  | Each tutor has a rating based on his/her tutorships. When the profile of the tutor is visited, this rating is shared to the viwer |  |
+| What is the percentage of sessions taken that have not presented errors in the last week? | 1 | We need to be aware of the crashes the App presents, that is the reason we implemented Firebase Crashlytics to visualize the percentaje of sessions that has crashed per week |  |
+| Event with the highest number of users who have done it | 3 | An important part of how the users see our App is the way the main features are being used. We need to understand what are the priorities and what kind of features the clients are using the most to provide a better service out of this events (features) |  |
+| What devices is the App running from?  | 4 | Fragmentation is relevant for the App to get into a wide market. We use Firebase Analytics to get this information so we can provide support to a different Android OS versions | ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/69730537/341a56b2-4575-4242-b443-ffaff605cf30) |
 
 ## Eventual connectivity strategies 
 We used a way to let the user know when they do not have internet connection and we separate ir in two ways, firstly we implemented an error that returns our firebase auth library, that way it will show a warning message like the one bellow:
