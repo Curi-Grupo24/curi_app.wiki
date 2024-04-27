@@ -98,6 +98,11 @@ We implemented this flow with firebase auth and we have the error managers wethe
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/3ad8cdcb-e30b-4f4c-8fd5-b96b64bdb9fa)
 
 
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/768bbea5-a17a-41b7-9011-b42abda1f77c
+
+![WhatsApp Image 2024-04-27 at 1 20 51 AM](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/694e9315-4023-4245-98d3-1117b87a8784)
+
+
 ### Dashboard
 On the main Dashboard of the app, the one that could be named aas home page we have different functionalities wether the user is a student, or a student-tutor or if the user is new and does not have any class available as student or tutor, they are listed bellow:
 
