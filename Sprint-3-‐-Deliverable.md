@@ -8,9 +8,9 @@ As it was not completeley implemented on the Sprint 2, we decided to fully imple
 | Was my class added to my classes list after adding it? |      2    |         |         |
 |was my application as tutor sended after applying as tutor?|      2    |         |         |
 |Is there any tutor that has rating above 4.0 on the class I want? |      2    |         |         |
-|  BQ<1>  |          |         |         |
-|  BQ<2>  |          |         |         |
-|  BQ<3>  |          |         |         |
+| What is the percentage of sessions taken that have not presented errors in the last week? | 1 |         |         |
+| Event with the highest number of users who have done it | 3 |         |         |
+| What devices is the App running from?  |  4 |         |         |
 
 ## Eventual connectivity strategies 
 We used a way to let the user know when they do not have internet connection and we separate ir in two ways, firstly we implemented an error that returns our firebase auth library, that way it will show a warning message like the one bellow:
