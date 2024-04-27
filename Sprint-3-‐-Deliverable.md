@@ -140,6 +140,7 @@ Afater the Login we load the user info that will be available on the dashboard a
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/866ee669-ae69-40ab-be96-733a1d52f561)
 
 #### Filter My classes
+If we want to add a new class we could search by semestrer, type, name, or career, we could filter them alone or all of the above.
 
 ##### Filter by career
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/a6bb0d7d-4fd4-4a4a-9d6b-d44ca89466b7)
@@ -178,26 +179,30 @@ Afater the Login we load the user info that will be available on the dashboard a
 
 #### Search, Filter new Classes
 
+If we want to add a new class we could search by semestrer, type, name, or career, we could filter them alone or all of the above.
+
 ### Class Dashboard
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/b8a90e73-3480-4c05-8417-36eb2dc35c58)
 
-#### Get Favourite Tutors
-
 ### Tutors List
+
+If we tap on either "Lowe price", "rate" or "see all" insude a class there we can find the list of availabe tutors that we currently have.
 
 #### Filter Tutors of the class I am in
 
 ### Chat
+As we found it really important to have communication between the student and the tutor, we implemented a chat, a text chat.
 
 #### Chat with a Tutor I selected
+
+Here is the representation of the chat fully working:
+[CHAT VIDEO REPRESENTATION AND EXPLANATION](https://drive.google.com/file/d/1R3CLZ8P9T51bLWCYrLc0mILjGk33koXw/view?usp=sharing)
 
 ### Profile
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/a6885dd5-3733-4034-ba07-3c2fc15f61f6)
 
-
-#### Get user Information
 
 #### Time Sensitive notifications
 
