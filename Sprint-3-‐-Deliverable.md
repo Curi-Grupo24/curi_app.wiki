@@ -81,24 +81,32 @@ As we implemented a considerable amount of features inside our app, we thought i
 ### Auth Flow
 
 #### Login
+We have a Login with error manage, as if the user is connected to intenret or if he/she introduces badly their information, also we have a validator of the format of the e-mail.
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/d4ea1f12-ca0d-4f44-a6d2-abd5fff37189)
 
 
 #### Register
+We implemented a register flow with error managinf if we had a problem of connectivity on the device, or we had a problem on the server, also each input has its error manager wether if it has not the correct format or if its missing to fill. We added a Tooltip for the user to know how to enter the password information or the e-mail information.
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/1ddfda34-4476-4b63-9d30-6be3b59d43be)
 
 
 #### Forgot Password
+We implemented this flow with firebase auth and we have the error managers wether the user losts intenet connection or the user enter wrong the information of the e-mail, this would send an e-mail for cnhanging the password of the user.
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/3ad8cdcb-e30b-4f4c-8fd5-b96b64bdb9fa)
 
 
 ### Dashboard
+On the main Dashboard of the app, the one that could be named aas home page we have different functionalities wether the user is a student, or a student-tutor or if the user is new and does not have any class available as student or tutor, they are listed bellow:
 
-#### Usuario sin materials
+#### User With No Classes
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/b5afcc15-2424-4746-997d-72469ab9d130)
 
 
-#### Usuario con materias
+#### User with classes
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/17cc8ffe-2c74-4d95-a660-1b4b7b776dc5)
 
 
