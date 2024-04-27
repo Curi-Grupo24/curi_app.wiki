@@ -16,6 +16,9 @@ As it was not completeley implemented on the Sprint 2, we decided to fully imple
 We used a way to let the user know when they do not have internet connection and we separate ir in two ways, firstly we implemented an error that returns our firebase auth library, that way it will show a warning message like the one bellow:
 
 
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/0cc713a9-0a99-45b0-9db3-d820bb77c900
+
+
 
 Also, there could be a problem if the user is already logged into the application, so we implemented another warnings in case the user lost their internet connection already logged into the app, it shows an error message as the one bellow:
 
