@@ -63,10 +63,16 @@ As we implemented a considerable amount of features inside our app, we thought i
 ### Auth Flow
 
 #### Login
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/d6d7eec9-a8d8-4fd7-829e-fce6015d9b06)
+
 
 #### Register
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/1ddfda34-4476-4b63-9d30-6be3b59d43be)
+
 
 #### Forgot Password
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/3ad8cdcb-e30b-4f4c-8fd5-b96b64bdb9fa)
+
 
 ### Dashboard
 
