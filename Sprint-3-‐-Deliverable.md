@@ -31,7 +31,15 @@ We added ir to teh petitions we are making to firebase, that way it would not le
 
 As there is some information we do not require to get to our DB, we thought we could save the information of the tutors a user decided to save to therir favoutites, so that way we are saving space in our DB's that does not give the organization that much of value because we already have the ratings of a user. Formaking this real we implemented a library that helps us to get access to the local storage of the device, it is called Share-Preferences, we know it is not a library that gives us encrypted or secure local storage and that the other apps we have on the device could access the information we store in there, but, as we are saving non-personal information there is no risky vulnerability in it. Furthermore, if we consider we could save more information, but, more sensitive information we could use Secure Storage, that gives us the opportunity of scape vulnerabilities for sensitive information.
 
-//fotito
+Here is the visibility we implemented on the app for when we add a Tutor to our favs list on our local Storage:
+
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/1a0627ca-de66-483c-818e-d69017e04787
+
+We implemented it by using the following methos using shared preferences:
+
+<img width="693" alt="Screenshot 2024-04-26 at 11 53 31 PM" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/b6d7de62-0436-4858-a931-b5b3c5006e94">
+
 
 ## Multi-Thrading Strategies.
 
