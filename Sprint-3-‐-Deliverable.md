@@ -112,6 +112,7 @@ On the main Dashboard of the app, the one that could be named aas home page we h
 
 #### Student Classes
 
+A Student can see, search and filter for their available classes.
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/abd84032-d93d-47e0-bb73-66b946d60a39)
 
 #### Tutors Classes
