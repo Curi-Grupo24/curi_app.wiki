@@ -112,14 +112,19 @@ On the main Dashboard of the app, the one that could be named aas home page we h
 
 #### Student Classes
 
-A Student can see, search and filter for their available classes.
+A Student can see, search and filter for their available classes in a section easy to access on the dashboard:
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/abd84032-d93d-47e0-bb73-66b946d60a39)
 
 #### Tutors Classes
 
+A Tutor can see, in a section easy to access on the dashboard his available class as tutor:
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f0909edf-917a-4723-920d-57796801de05)
 
 #### Load User Info
+
+Afater the Login we load the user info that will be available on the dashboard as so the name of the user and on the profile view.
 
 ### My Classes as Student
 
