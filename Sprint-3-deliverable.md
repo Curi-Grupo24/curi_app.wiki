@@ -75,6 +75,12 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 
 ### Dashboard
+
+#### Usuario sin materials
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/b5afcc15-2424-4746-997d-72469ab9d130)
+
+
+#### Usuario con materias
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/17cc8ffe-2c74-4d95-a660-1b4b7b776dc5)
 
 
