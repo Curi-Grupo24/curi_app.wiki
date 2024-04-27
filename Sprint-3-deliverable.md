@@ -129,7 +129,7 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 ### Enroll As Monitor
 
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/bab6985d-fe65-4f20-a016-f7117d821b35)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/b5afcc15-2424-4746-997d-72469ab9d130)
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/7d73a88b-b56d-4ea7-bcf5-6f454932c54f)
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/37002743-5c44-4e13-a607-6d21285c13ea)
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/b58dfdc4-e9ce-4585-82a2-0bd83d7c9007)
