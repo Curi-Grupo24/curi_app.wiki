@@ -86,9 +86,21 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 ### My Classes as Student
 
+
+
 #### Get My Classes
 
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/866ee669-ae69-40ab-be96-733a1d52f561)
+
 #### Filter My classes
+
+##### Filter by career
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/a6bb0d7d-4fd4-4a4a-9d6b-d44ca89466b7)
+
+##### Search by name
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/ba5a362e-3ee0-4dd3-8410-775a781d8984)
+
+
 
 #### Delete Class
 
@@ -107,6 +119,8 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 ### Enroll As Monitor
 
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0219cc9a-906c-4520-affb-b16b3481b293)
+
 #### Search, Filter new Classes
 
 ### Class Dashboard
@@ -122,5 +136,8 @@ As we implemented a considerable amount of features inside our app, we thought i
 #### Chat with a Tutor I selected
 
 ### Profile
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/a6885dd5-3733-4034-ba07-3c2fc15f61f6)
+
 
 #### Get user Information
