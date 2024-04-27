@@ -36,7 +36,7 @@ Here is the visibility we implemented on the app for when we add a Tutor to our 
 
 https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/1a0627ca-de66-483c-818e-d69017e04787
 
-We implemented it by using the following methos using shared preferences:
+We implemented it by using the following method using shared preferences:
 
 <img width="693" alt="Screenshot 2024-04-26 at 11 53 31 PM" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/b6d7de62-0436-4858-a931-b5b3c5006e94">
 
