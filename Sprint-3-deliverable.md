@@ -19,7 +19,10 @@ We used a way to let the user know when they do not have internet connection and
 
 Also, there could be a problem if the user is already logged into the application, so we implemented another warnings in case the user lost their internet connection already logged into the app, it shows an error message as the one bellow:
 
-//fotito
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/00cd85e8-e6a2-43ca-b5d2-45f8cf3b07ca
+
+We added ir to teh petitions we are making to firebase, that way it would not let to a dead state.
 
 ## Local Storage Strategies.
 
