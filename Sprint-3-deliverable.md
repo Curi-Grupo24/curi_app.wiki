@@ -92,16 +92,16 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 #### Delete Class
 
-#### Search Filter and Add new classes flow
+### Search Filter and Add new classes flow
 
-##### Search Filter and Add new classes
+#### Search Filter and Add new classes
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/55747095-c6da-4522-904f-5c07261a7cf9)
 
-##### Filter
+#### Filter
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/6938a093-a9e5-4f3f-8912-c48591c25eb2)
 
-##### Add new classes
+#### Add new classes
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/7181ba98-b177-42d0-ae29-c3bdd9f67351)
 
 
