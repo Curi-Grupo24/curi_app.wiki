@@ -15,7 +15,7 @@ As it was not completeley implemented on the Sprint 2, we decided to fully imple
 ## Eventual connectivity strategies 
 We used a way to let the user know when they do not have internet connection and we separate ir in two ways, firstly we implemented an error that returns our firebase auth library, that way it will show a warning message like the one bellow:
 
-//fotito
+
 
 Also, there could be a problem if the user is already logged into the application, so we implemented another warnings in case the user lost their internet connection already logged into the app, it shows an error message as the one bellow:
 
