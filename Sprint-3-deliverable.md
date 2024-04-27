@@ -80,13 +80,17 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 #### Student Classes
 
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/abd84032-d93d-47e0-bb73-66b946d60a39)
+
 #### Tutors Classes
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f0909edf-917a-4723-920d-57796801de05)
 
 #### Load User Info
 
 ### My Classes as Student
 
-
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/2e72f5d0-674a-42d0-9a95-43b066cffc42)
 
 #### Get My Classes
 
@@ -100,9 +104,9 @@ As we implemented a considerable amount of features inside our app, we thought i
 ##### Search by name
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/ba5a362e-3ee0-4dd3-8410-775a781d8984)
 
-
-
 #### Delete Class
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0ea9892f-58e4-4a2c-8b4f-9c684c7969be)
 
 ### Search Filter and Add new classes flow
 
@@ -124,6 +128,8 @@ As we implemented a considerable amount of features inside our app, we thought i
 #### Search, Filter new Classes
 
 ### Class Dashboard
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/b8a90e73-3480-4c05-8417-36eb2dc35c58)
 
 #### Get Favourite Tutors
 
