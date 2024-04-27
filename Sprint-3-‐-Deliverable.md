@@ -184,5 +184,9 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/1c6ffe58-581e-438b-90f7-faf4c54c578b
 
+## ETHICS VIDEO
+
+Here you can find the Ethics video we made for this Sprint: [LINK TO VIDEO](https://youtu.be/k1_HErhcTFI)
+
 
 
