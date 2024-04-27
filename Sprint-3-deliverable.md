@@ -128,8 +128,9 @@ As we implemented a considerable amount of features inside our app, we thought i
 
 
 ### Enroll As Monitor
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/bab6985d-fe65-4f20-a016-f7117d821b35)
 
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0219cc9a-906c-4520-affb-b16b3481b293)
+
 
 #### Search, Filter new Classes
 
