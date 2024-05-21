@@ -6,10 +6,24 @@ The wiki is organized by sprint, providing a clear view of progress made during 
 
 ### Implemented Features
 
-
+The following section comprenhends the view and explanation of the different features implemented throught each sprint of the course. In it, we will find the general description and app visualization that will help the reader to understand the implementation, and the ehaviour, of the features.
 
 #### Sprint 2
+1. User authentication with Firebase authentication
+
+2. Update profile picture using camera
+
+3. Profile management
+
+4. See associated courses
+
+5. Filter by course
+
+
 #### Sprint 3
+
+
+
 #### Sprint 4
 
 ### Implemented BQs
