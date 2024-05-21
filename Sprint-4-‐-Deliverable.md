@@ -4,6 +4,7 @@ This wiki serves as a central repository for all technical documentation related
 
 The wiki is organized by sprint, providing a clear view of progress made during each development cycle. Additionally, sections dedicated to value proposition, revenue model and micro-optimization strategies offer valuable insights into the project's goals and technical considerations. This collects all the development process of the project through the Mobile Apps Development course.
 
+___
 ### Implemented Features
 
 The following section comprenhends the view and explanation of the different features implemented throught each sprint of the course. In it, we will find the general description and app visualization that will help the reader to understand the implementation, and the ehaviour, of the features.
@@ -75,14 +76,6 @@ To optimize performance and minimize network traffic, this section explores the 
 #### Sprint 3
 #### Sprint 4
 
-### Value Proposition
-
-
-
-### Proposed revenue model
-
-
-
 ### Micro-Optimization Strategies
 
 Optimizing app performance is an ongoing process. This section details the micro-optimization strategies implemented in this project. We'll explore the techniques used to identify performance bottlenecks and improve efficiency. This might include optimizing code for specific use cases, reducing memory usage, or leveraging efficient data structures. The section will showcase the results of these optimizations, highlighting the improvements in performance metrics like speed and resource consumption.
@@ -94,5 +87,12 @@ Optimizing app performance is an ongoing process. This section details the micro
 #### Second Strategy
 #### Performance analysis post micro-optimizations, Profiling tool
 
+### Value Proposition
 
+
+
+### Proposed revenue model
+
+
+___
 ### Ethics video
