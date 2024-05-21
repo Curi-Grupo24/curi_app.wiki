@@ -32,6 +32,15 @@ The following section comprenhends the view and explanation of the different fea
 Business Questions (BQs) play a crucial role in app development. By clearly defining BQs, developers can design solutions that directly address the core business needs. We have outlined various BQs, along with detailed descriptions and visualizations of their implemented solutions.
 
 #### Sprint 2
+1. Which hour is the most scheduled? (Type 3)
+* Reason: We are evaluating the critical time of the day in which the app is being used the most by analyzing the main feature. It let us see the need of scalability.
+
+2. Which filter is the most used for searching for tutors? (Type 3)
+* Reason: We are analyzing how useful this feature is in order to improve/modify it so we can improve UX.
+
+3. What is the most scheduled tutorship of the month? (Type 4)
+* Reason: With this data we can build information about what students are looking for in a certain period of the semester, so we can identify patterns and take advantage from this info.
+
 #### Sprint 3
 #### Sprint 4
 
