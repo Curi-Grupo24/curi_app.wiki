@@ -69,10 +69,10 @@
 
 ### Micro-Optimization Strategies
 #### Performance analysis pre micro-optimizations, Profiling tool
-#### Design of micro-optimization
+#### Micro-optimization design
 #### Implementation
-##### First Strategy
-##### Second Strategy
+#### First Strategy
+#### Second Strategy
 #### Performance analysis post micro-optimizations, Profiling tool
 
 
