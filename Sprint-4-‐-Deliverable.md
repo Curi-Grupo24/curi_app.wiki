@@ -61,26 +61,71 @@ The application generates data from various features. Utilizing Firebase service
 
 Mobile applications often operate in environments with varying connectivity levels. To ensure a seamless user experience, developers must consider strategies for eventual consistency, where data updates might not be immediately reflected across all devices. This section explores the approaches taken in this project to handle eventual connectivity and maintain data integrity.
 
+We used a way to let the user know when they do not have internet connection and we separate ir in two ways, firstly we implemented an error that returns our firebase auth library, that way it will show a warning message like the one bellow:
+
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/0cc713a9-0a99-45b0-9db3-d820bb77c900
+
+
+
+Also, there could be a problem if the user is already logged into the application, so we implemented another warnings in case the user lost their internet connection already logged into the app, it shows an error message as the one bellow:
+
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/00cd85e8-e6a2-43ca-b5d2-45f8cf3b07ca
+
+We added ir to teh petitions we are making to firebase, that way it would not let to a dead state.
 
 
 ### Local Storage Strategies
 
 Local storage provides a mechanism for apps to persist data on the user's device. This section details the strategies employed in this project to leverage local storage for functionalities like caching frequently accessed data or maintaining user preferences even when offline. We'll explore the choices made regarding data types suitable for local storage and how these strategies enhance the app's performance and usability.
 
+As there is some information we do not require to get to our DB, we thought we could save the information of the tutors a user decided to save to therir favoutites, so that way we are saving space in our DB's that does not give the organization that much of value because we already have the ratings of a user. Formaking this real we implemented a library that helps us to get access to the local storage of the device, it is called Share-Preferences, we know it is not a library that gives us encrypted or secure local storage and that the other apps we have on the device could access the information we store in there, but, as we are saving non-personal information there is no risky vulnerability in it. Furthermore, if we consider we could save more information, but, more sensitive information we could use Secure Storage, that gives us the opportunity of scape vulnerabilities for sensitive information.
 
+Here is the visibility we implemented on the app for when we add a Tutor to our favs list on our local Storage:
+
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/1a0627ca-de66-483c-818e-d69017e04787
+
+We implemented it by using the following method using shared preferences:
+
+<img width="693" alt="Screenshot 2024-04-26 at 11 53 31 PM" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/b6d7de62-0436-4858-a931-b5b3c5006e94">
 
 ### Multi-threading Strategies
 
 To achieve responsiveness and efficient background processing, this section explores the async programming techniques used in the Flutter project. We'll delve into how the app utilizes asynchronous methods to handle long-running or CPU-intensive tasks without hindering the user interface's fluidity. We'll also discuss any mechanisms used to manage concurrency and ensure data consistency when multiple asynchronous operations access shared resources.
 
+The application uses concurrency to avoid blocking the main thread, as Flutter works as mono-Thread. This is implemented in the repositories implementation by using Future-async functions. This way, the application can complete other work while it waits for the results of this function. We use this type of functions on every repository implementation. This is an example of the way we used it:
 
+<img width="640" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/d5109d44-4219-4298-9844-d543d60ca3c4">
+
+<img width="528" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/65b7ddcb-6054-47d0-8bd9-3d741b68980e">
+
+We are using a total of 83 Future-async functions on our app in 45 different files. We did use the most Future funtions as `Future<Either<dynamic, dynamic>>` that helped us to receive one of two states, either Successfull state being Right, or an error state being left, an example of the usage we did is bellow:
+
+<img width="782" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/7e0a188f-7004-40ab-ba2f-d7f25cef0a9f">
+
+In this example of the _Forgot your password flow_ we are returning a Successfull State with a String in case we could send the e-mail of confirmation of changing the password or a state of Error with it's corresponding String that will later show to the user.
+
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/e19ed1d7-8a64-4b7b-a6c7-83d90bfc7f58
+
+Also, for making this usage of multi-threading we implemented a multi-bloc usage on the Home-Dashboard, that way we could see how the app is rendering loading each functionality separately:
+
+
+https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/fdc77b7a-3570-4d9e-86d7-902bcd011ad0
 
 
 ### Caching Strategies
 
 To optimize performance and minimize network traffic, this section explores the caching strategies employed. We'll delve into the techniques used to store frequently accessed data locally, potentially leveraging caching libraries or frameworks. We'll discuss the chosen caching policies, such as least recently used (LRU) or time-based expiration, to determine which data is cached and for how long. Additionally, we'll explore the mechanisms used to invalidate cached data to ensure it remains current.
 
+As we decided to implement BLoC on our solution, it gives us a state manager that leaves some information on caché so that the information we need to store on caché and having it first handed is available and easy to manage, this is thanks to the States we manage on each bloc, also there is a Flutter Native usage of states on StatefullWidgets were the state we are in that widget is stored on cache.
 
+This is the way we use the states on BLoC:
+<img width="616" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/b32c6346-d68a-4a23-94ae-b57b8c12d83e">
+
+In this example we are emiting states that since they don't change they are going to be stored on caché, having that information stored there is so usefull, for example in the view of searching for a new class, or filtering them.
 
 ### Micro-Optimization Strategies
 
