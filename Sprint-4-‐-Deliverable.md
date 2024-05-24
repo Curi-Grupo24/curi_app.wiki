@@ -7,7 +7,7 @@ The wiki is organized by sprint, providing a clear view of progress made during 
 ___
 ### Implemented Features
 
-The following section comprenhends the view and explanation of the different features implemented throught each sprint of the course. In it, we will find the general description and app visualization that will help the reader to understand the implementation, and the ehaviour, of the features.
+The following section comprenhends the view and explanation of the different features implemented throught each sprint of the course. In it, we will find the general description and app visualization that will help the reader to understand the implementation, and the behaviour, of the features.
 
 #### Sprint 2
 1. User authentication with Firebase authentication
@@ -55,42 +55,32 @@ Business Questions (BQs) play a crucial role in app development. By clearly defi
 
 The application generates data from various features. Utilizing Firebase services like Firestore, Firebase Analytics, and Firebase Crashlytics, the development process has collected a diverse range of data. This data is then transformed into actionable insights through a data pipeline, ultimately serving the app's functionalities.
 
-#### Sprint 2
-#### Sprint 3
-#### Sprint 4
+
 
 ### Eventual Connectivity Strategies
 
 Mobile applications often operate in environments with varying connectivity levels. To ensure a seamless user experience, developers must consider strategies for eventual consistency, where data updates might not be immediately reflected across all devices. This section explores the approaches taken in this project to handle eventual connectivity and maintain data integrity.
 
-#### Sprint 2
-#### Sprint 3
-#### Sprint 4
+
 
 ### Local Storage Strategies
 
 Local storage provides a mechanism for apps to persist data on the user's device. This section details the strategies employed in this project to leverage local storage for functionalities like caching frequently accessed data or maintaining user preferences even when offline. We'll explore the choices made regarding data types suitable for local storage and how these strategies enhance the app's performance and usability.
 
-#### Sprint 2
-#### Sprint 3
-#### Sprint 4
+
 
 ### Multi-threading Strategies
 
 To achieve responsiveness and efficient background processing, this section explores the async programming techniques used in the Flutter project. We'll delve into how the app utilizes asynchronous methods to handle long-running or CPU-intensive tasks without hindering the user interface's fluidity. We'll also discuss any mechanisms used to manage concurrency and ensure data consistency when multiple asynchronous operations access shared resources.
 
-#### Sprint 2
-#### Sprint 3
-#### Sprint 4
+
 
 
 ### Caching Strategies
 
 To optimize performance and minimize network traffic, this section explores the caching strategies employed. We'll delve into the techniques used to store frequently accessed data locally, potentially leveraging caching libraries or frameworks. We'll discuss the chosen caching policies, such as least recently used (LRU) or time-based expiration, to determine which data is cached and for how long. Additionally, we'll explore the mechanisms used to invalidate cached data to ensure it remains current.
 
-#### Sprint 2
-#### Sprint 3
-#### Sprint 4
+
 
 ### Micro-Optimization Strategies
 
