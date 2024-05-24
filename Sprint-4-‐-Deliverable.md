@@ -51,11 +51,6 @@ Business Questions (BQs) play a crucial role in app development. By clearly defi
 | Is there a way to ensure that I wont miss my appointment? | 2 | Users are the center of the project, we want to ensure they are having the best results with their investments. The App notifies when the meeting is 10 minutes left so the user will not loose it | ![WhatsApp Image 2024-04-26 at 11 53 24 PM](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/75f19f89-6486-47cb-ae9d-ca2f09a59582) |
 #### Sprint 4
 
-### Collected data
-
-The application generates data from various features. Utilizing Firebase services like Firestore, Firebase Analytics, and Firebase Crashlytics, the development process has collected a diverse range of data. This data is then transformed into actionable insights through a data pipeline, ultimately serving the app's functionalities.
-
-
 
 ### Eventual Connectivity Strategies
 
