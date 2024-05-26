@@ -141,8 +141,11 @@ In this part we are going to focus on three main scenarios, Authenticate, applyi
 1. Authenticate scenario:
 2. Dashboard scenario:
 
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/985219e8-46b9-4f8b-aba6-c6445bed1bf4)
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0dd71728-046e-4a94-9d47-eb102cf21df0)
 
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f7599427-4c19-4426-83d7-edfc3b8aa39a)
 
 #### Micro-optimization design
 #### Implementation
