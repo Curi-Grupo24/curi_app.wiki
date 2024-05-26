@@ -138,7 +138,11 @@ Optimizing app performance is an ongoing process. This section details the micro
 
 #### Performance analysis pre micro-optimizations, Profiling tool
 In this part we are going to focus on three main scenarios, Authenticate, applying to be a monitor, and the dashboard.
-1. Authenticate scenario: The first scenario comprehends the steps to log in into the application.
+1. Authenticate scenario:
+2. Dashboard scenario:
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0dd71728-046e-4a94-9d47-eb102cf21df0)
+
 
 #### Micro-optimization design
 #### Implementation
