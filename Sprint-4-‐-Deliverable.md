@@ -39,9 +39,11 @@ All of them will show the users name as greeting.
 17. Add a tutor to favorites.
 18. Get the information of the tutor.
 19. Chat with tutor (functional live chat).
-20. Change profile Picture by using the camera or the gallery.
-21. For an Administrator user: Get all the available caandidatures for tutoring.
-22. For an Adminisrator user: accept a candidature.
+20. Payment Gateway
+21. Notifications of an upcoming tutorship
+22. Change profile Picture by using the camera or the gallery.
+23. For an Administrator user: Get all the available caandidatures for tutoring.
+24. For an Adminisrator user: accept a candidature.
 
 ### Implemented BQs
 
