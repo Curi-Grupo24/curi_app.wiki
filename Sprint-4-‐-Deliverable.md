@@ -38,9 +38,10 @@ All of them will show the users name as greeting.
 16. Get the information of a class once the student has selected it (it brings the available tutors for each class)
 17. Add a tutor to favorites.
 18. Get the information of the tutor.
-19. Change profile Picture by using the camera or the gallery.
-20. For an Administrator user: Get all the available caandidatures for tutoring.
-21. For an Adminisrator user: accept a candidature.
+19. Chat with tutor (functional live chat).
+20. Change profile Picture by using the camera or the gallery.
+21. For an Administrator user: Get all the available caandidatures for tutoring.
+22. For an Adminisrator user: accept a candidature.
 
 ### Implemented BQs
 
