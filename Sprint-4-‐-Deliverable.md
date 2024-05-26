@@ -137,6 +137,9 @@ In this example we are emiting states that since they don't change they are goin
 Optimizing app performance is an ongoing process. This section details the micro-optimization strategies implemented in this project. We'll explore the techniques used to identify performance bottlenecks and improve efficiency. This might include optimizing code for specific use cases, reducing memory usage, or leveraging efficient data structures. The section will showcase the results of these optimizations, highlighting the improvements in performance metrics like speed and resource consumption.
 
 #### Performance analysis pre micro-optimizations, Profiling tool
+In this part we are going to focus on three main scenarios, Authenticate, applying to be a monitor, and the dashboard.
+1. Authenticate scenario: The first scenario comprehends the steps to log in into the application.
+
 #### Micro-optimization design
 #### Implementation
 #### First Strategy
