@@ -5,6 +5,10 @@ This wiki serves as a central repository for all technical documentation related
 The wiki is organized by sprint, providing a clear view of progress made during each development cycle. Additionally, sections dedicated to value proposition, revenue model and micro-optimization strategies offer valuable insights into the project's goals and technical considerations. This collects all the development process of the project through the Mobile Apps Development course.
 
 ___
+### Value Proposition
+
+Propose and justify the value proposition of your app basing on your implemented features, implemented business  questions,proposed revenue  model, and collected data.
+
 ### Implemented Features
 
 The following section comprenhends the view and explanation of the different features implemented throught each sprint of the course. In it, we will find the general description and app visualization that will help the reader to understand the implementation, and the behaviour, of the features.
