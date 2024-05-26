@@ -7,7 +7,15 @@ The wiki is organized by sprint, providing a clear view of progress made during 
 ___
 ### Value Proposition
 
-Propose and justify the value proposition of your app basing on your implemented features, implemented business  questions,proposed revenue  model, and collected data.
+These value proposition includes customer-centric thinking, strategic alignment, and innovation, that will, ultimately, contribute to the success and sustainability of our business. These value proposition are also deeply tied to the PAS (Problem, Alternative, Solution), because it identifies the problems, Identify the Customer Needs with the alternative we can understand the existing solution and opportunity to differentiate from the rivals and with the solution we can highlight the unique selling points with that in mind the value proposition model must include the insights we get when we did the PAS for our app:
+
+Value proposal for a student taking a tutorship:
+
+![poster Value proposition canvas simple white](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/cb330c29-9bec-4ef9-b802-46c262091444)
+
+Value proposal for a student giving a tutoship:
+
+![poster Value proposition canvas simple white (1)](https://github.com/alejandrasilvalvarez/ISIS3510_202410_Team24/assets/53884974/8d998fa1-ea9d-42cc-918d-1829980d406d)
 
 ### Implemented Features
 
