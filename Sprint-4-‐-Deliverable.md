@@ -18,7 +18,8 @@ The following section comprenhends the view and explanation of the different fea
 1. Register account
 2. Login
 3. Forgot Password Flow
-4. Get user info:
+4. Get user info on dashboard:
+All of them will show the users name as greeting.
 - For new accounts the dashboard will show the option to register classes and enroll as a monitor.
 - For users with classes will show the classes registered by the user and theoption to enroll as a monitor.
 - For users that have classes as tutor and as student will show two different lists of each type of classes registered.
