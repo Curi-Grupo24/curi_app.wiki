@@ -13,23 +13,33 @@ Propose and justify the value proposition of your app basing on your implemented
 
 The following section comprenhends the view and explanation of the different features implemented throught each sprint of the course. In it, we will find the general description and app visualization that will help the reader to understand the implementation, and the behaviour, of the features.
 
-#### Sprint 2
-1. User authentication with Firebase authentication
+#### List of features
 
-2. Update profile picture using camera
+1. Register account
+2. Login
+3. Forgot Password Flow
+4. Get user info:
+- For new accounts the dashboard will show the option to register classes and enroll as a monitor.
+- For users with classes will show the classes registered by the user and theoption to enroll as a monitor.
+- For users that have classes as tutor and as student will show two different lists of each type of classes registered.
+- For administrator user will show the option to see all the tutors candidatures and the option to register new classes for the app.
 
-3. Profile management
-
-4. See associated courses
-
-5. Filter by course
-
-
-#### Sprint 3
-
-
-
-#### Sprint 4
+5. Get all the students classes.
+6. Add new class as student.
+7. delete classes as student.
+8. Filter all available classes by name, semester, type and career which the class is teached.
+9. Filter all my classes as student by name, semester, type and career which the class is teached.
+10. Get all the classes available on the app to be able to register to one.
+11. Get my tutors classes and if the tutor has not been accepted yet at the moment of selecting a class will show a static page saying they have to wait for acceptance.
+13. Filter classes to be elligible to enroll as a tutor, if a tutor has already registered the class as student it will show a warning of not being able to be a tutor on a class he is already a student.
+14. Enroll as a tutor flow (it is a survey).
+15. Register event to the calendar.
+16. Get the information of a class once the student has selected it (it brings the available tutors for each class)
+17. Add a tutor to favorites.
+18. Get the information of the tutor.
+19. Change profile Picture by using the camera or the gallery.
+20. For an Administrator user: Get all the available caandidatures for tutoring.
+21. For an Adminisrator user: accept a candidature.
 
 ### Implemented BQs
 
