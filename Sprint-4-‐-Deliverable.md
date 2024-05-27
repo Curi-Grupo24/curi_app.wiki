@@ -115,6 +115,8 @@ Here is the lintern we used on the developing of the app:
 
 With these optimizations we ensure not only that our code follows the clean guidelines we wanted to, but also that our app will be as optimized as possible in calls to functions and on the heaviness of the widgets, each bullet was thought for making optimizations to our app, ensuring the lowest weight and each function call.
 
+We used this optimizations since the very begginning of the developement of the app, so we were ensuring the optimization since the beginning of the proyect.
+
 
 #### Performance analysis post micro-optimizations, Profiling tool
 
