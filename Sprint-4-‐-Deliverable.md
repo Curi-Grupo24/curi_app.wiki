@@ -107,17 +107,14 @@ Memory:
 
 Performance:
 
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/4b783974-8320-4cee-a7eb-38a1c4f17eb9)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/9f86ad54-1d88-4e23-b133-dc6b8badd2d6)
 
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/45a93395-76c0-49d9-83fb-0f6abb8884d3)
 
 Memory:
 
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/6b28369a-9123-4cc2-aa54-784321f6af53)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/69a50a78-57a9-4de2-a77d-94f4298830f8)
 
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f5f7d386-676e-472b-b7e9-7c4a18b7ed63)
-
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/7f2ecd06-1288-4be5-8f0f-bb780db28c72)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/d4e6f9ee-ea67-4d88-914c-0bf360398811)
 
 
 
