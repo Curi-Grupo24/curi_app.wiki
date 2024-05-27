@@ -108,10 +108,13 @@ Here is the lintern we used on the developing of the app:
 
 <img width="830" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/ed1606a5-785e-4c14-8109-e84a00b4ab1b">
 <img width="707" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/8b305685-5f6b-4639-a8ee-d1e78848442c">
+
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/7f2ecd06-1288-4be5-8f0f-bb780db28c72)
+
 <img width="817" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/10213f19-2aa6-4fd2-bcd7-972edc0db303">
 <img width="665" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/61998e83-be58-4858-b54f-332f60af6e8a">
 
+With these optimizations we ensure not only that our code follows the clean guidelines we wanted to, but also that our app will be as optimized as possible in calls to functions and on the heaviness of the widgets, each bullet was thought for making optimizations to our app, ensuring the lowest weight and each function call.
 
 
 #### Performance analysis post micro-optimizations, Profiling tool
