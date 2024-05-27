@@ -79,6 +79,8 @@ Optimizing app performance is an ongoing process. This section details the micro
 In this part we are going to focus on three main scenarios, Authenticate, applying to be a monitor, and the dashboard.
 1. Authenticate scenario:
 
+In this scenario, we can see that the performance in this flow is pretty good as well as the memory management.
+
 Performance:
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/589711cc-3524-45c0-83d6-aa0374337819)
