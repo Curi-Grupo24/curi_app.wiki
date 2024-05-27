@@ -22,9 +22,9 @@ The following section comprenhends the view and explanation of the different fea
 
 #### List of features
 
-1. Register account
-2. Login
-3. Forgot Password Flow
+1. Register account - has error controls on each input and as our user-target are the sstudents at Universidad de Los Andes we only accept studends with uniandes e-mail. And it has implemented internt connection errors.
+2. Login - Has error control on the inputs and control if the username or password are wrong and internet connection error.
+3. Forgot Password Flow - has implemented error for input and sends and e-mail for password recovery and internet connection error management.
 4. Get user info on dashboard:
 All of them will show the users name as greeting.
 - For new accounts the dashboard will show the option to register classes and enroll as a monitor.
@@ -32,25 +32,25 @@ All of them will show the users name as greeting.
 - For users that have classes as tutor and as student will show two different lists of each type of classes registered.
 - For administrator user will show the option to see all the tutors candidatures and the option to register new classes for the app.
 
-5. Get all the students classes.
-6. Add new class as student.
-7. delete classes as student.
-8. Filter all available classes by name, semester, type and career which the class is teached.
-9. Filter all my classes as student by name, semester, type and career which the class is teached.
-10. Get all the classes available on the app to be able to register to one.
+5. Get all the students classes. - Has internet connection error management.
+6. Add new class as student. - Has implemented the error when a student has already register a class, has internet connection error management.
+7. delete classes as student. - Has internet connection error management and error for when a student has already deleted a class.
+8. Filter all available classes by name, semester, type and career which the class is teached. - it is managed by caché so it won't loose info for filtering when it has no internet connection.
+9. Filter all my classes as student by name, semester, type and career which the class is teached. - it is managed by caché so it won't loose info for filtering when it has no internet connection.
+10. Get all the classes available on the app to be able to register to one. Has internet connection failure
 11. Get my tutors classes and if the tutor has not been accepted yet at the moment of selecting a class will show a static page saying they have to wait for acceptance.
 13. Filter classes to be elligible to enroll as a tutor, if a tutor has already registered the class as student it will show a warning of not being able to be a tutor on a class he is already a student.
-14. Enroll as a tutor flow (it is a survey).
-15. Register event to the calendar.
-16. Get the information of a class once the student has selected it (it brings the available tutors for each class)
-17. Add a tutor to favorites.
-18. Get the information of the tutor.
-19. Chat with tutor (functional live chat).
-20. Payment Gateway
+14. Enroll as a tutor flow (it is a survey). has internet connection failure management and has an error management for when the user has not completet the whole survey.
+15. Register event to the calendar. - has internet connection failure.
+16. Get the information of a class once the student has selected it (it brings the available tutors for each class) if the class has no tutors available it will show no tutors.
+17. Add a tutor to favorites. it is managed by cache
+18. Get the information of the tutor. it has internet connection failure and if the user already entered the page it has manage by cache for seeing the information once more on a different tutor.
+19. Chat with tutor (functional live chat). - Has internet conenction failure, also, the messages sent are managed by cache so the information  sent wont be loose if I have no internet conenction.
+20. Payment Gateway 
 21. Notifications of an upcoming tutorship
-22. Change profile Picture by using the camera or the gallery.
-23. For an Administrator user: Get all the available caandidatures for tutoring.
-24. For an Adminisrator user: accept a candidature.
+22. Change profile Picture by using the camera or the gallery. - manage internet conection failure.
+23. For an Administrator user: Get all the available caandidatures for tutoring. - Has internet conenction failure. Once the list is charged it has manage by cache.
+24. For an Adminisrator user: accept a candidature. has internet connection failure.
 
 ### Implemented BQs
 
