@@ -13,6 +13,8 @@ Value proposal for a student taking a tutorship/ giving a tutorship:
 
 ![poster Value proposition canvas simple white (2)](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/2f451a49-0c55-4dc7-b762-20b8baf22dfd)
 
+### Revenue Model
+We implemented a payment gateway for which we can have a percentage of each payment, this is already implemented on the app.
 
 ### Implemented Features
 
