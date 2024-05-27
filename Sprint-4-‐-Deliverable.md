@@ -113,7 +113,6 @@ In this part we are going to focus on three main scenarios, Authenticate, applyi
 
 Mobile applications often operate in environments with varying connectivity levels. To ensure a seamless user experience, developers must consider strategies for eventual consistency, where data updates might not be immediately reflected across all devices. This section explores the approaches taken in this project to handle eventual connectivity and maintain data integrity.
 
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/e35465cf-b66b-463e-99ae-02f28af189de)
 We used a way to let the user know when they do not have internet connection and we separate ir in two ways, firstly we implemented an error that returns our firebase auth library, that way it will show a warning message like the one bellow:
 
 
