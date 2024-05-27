@@ -104,11 +104,13 @@ Memory:
 
 3.  Becoming tutor flow.
 
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/c3cb4b9b-9c4b-4f02-be38-4b0096645648)
+Performance:
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/4b783974-8320-4cee-a7eb-38a1c4f17eb9)
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/45a93395-76c0-49d9-83fb-0f6abb8884d3)
+
+Memory:
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/6b28369a-9123-4cc2-aa54-784321f6af53)
 
