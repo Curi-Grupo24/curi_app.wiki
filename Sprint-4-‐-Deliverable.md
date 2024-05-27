@@ -76,7 +76,8 @@ Business Questions (BQs) play a crucial role in app development. By clearly defi
 Optimizing app performance is an ongoing process. This section details the micro-optimization strategies implemented in this project. We'll explore the techniques used to identify performance bottlenecks and improve efficiency. This might include optimizing code for specific use cases, reducing memory usage, or leveraging efficient data structures. The section will showcase the results of these optimizations, highlighting the improvements in performance metrics like speed and resource consumption.
 
 #### Performance analysis pre micro-optimizations, Profiling tool
-In this part we are going to focus on three main scenarios, Authenticate, applying to be a monitor, and the dashboard.
+In this part we are going to focus on three main scenarios, Authenticate, Profile, and the dashboard.
+
 1. Authenticate scenario:
 
 In this scenario, we can see that the performance in this flow is pretty good as well as the memory management.
@@ -102,7 +103,7 @@ Memory:
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f7599427-4c19-4426-83d7-edfc3b8aa39a)
 
-3.  Becoming tutor flow.
+3.  Profile scenario.
 
 Performance:
 
