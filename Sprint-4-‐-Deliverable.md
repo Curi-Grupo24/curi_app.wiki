@@ -134,9 +134,6 @@ With these optimizations we ensure not only that our code follows the clean guid
 We used this optimizations since the very begginning of the developement of the app, so we were ensuring the optimization since the beginning of the proyect.
 
 
-#### Performance analysis post micro-optimizations, Profiling tool
-
-
 ### Eventual Connectivity Strategies
 
 Mobile applications often operate in environments with varying connectivity levels. To ensure a seamless user experience, developers must consider strategies for eventual consistency, where data updates might not be immediately reflected across all devices. This section explores the approaches taken in this project to handle eventual connectivity and maintain data integrity.
