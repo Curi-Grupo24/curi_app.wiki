@@ -71,6 +71,27 @@ Business Questions (BQs) play a crucial role in app development. By clearly defi
 | Is there a way to ensure that I wont miss my appointment? | 2 | Users are the center of the project, we want to ensure they are having the best results with their investments. The App notifies when the meeting is 10 minutes left so the user will not loose it | ![WhatsApp Image 2024-04-26 at 11 53 24 PM](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/75f19f89-6486-47cb-ae9d-ca2f09a59582) |
 | | 5 | | |
 
+### Micro-Optimization Strategies
+
+Optimizing app performance is an ongoing process. This section details the micro-optimization strategies implemented in this project. We'll explore the techniques used to identify performance bottlenecks and improve efficiency. This might include optimizing code for specific use cases, reducing memory usage, or leveraging efficient data structures. The section will showcase the results of these optimizations, highlighting the improvements in performance metrics like speed and resource consumption.
+
+#### Performance analysis pre micro-optimizations, Profiling tool
+In this part we are going to focus on three main scenarios, Authenticate, applying to be a monitor, and the dashboard.
+1. Authenticate scenario:
+2. Dashboard scenario:
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/985219e8-46b9-4f8b-aba6-c6445bed1bf4)
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0dd71728-046e-4a94-9d47-eb102cf21df0)
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f7599427-4c19-4426-83d7-edfc3b8aa39a)
+
+#### Micro-optimization design
+#### Implementation
+#### First Strategy
+#### Second Strategy
+#### Performance analysis post micro-optimizations, Profiling tool
+
 
 ### Eventual Connectivity Strategies
 
@@ -141,33 +162,6 @@ This is the way we use the states on BLoC:
 <img width="616" alt="image" src="https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53884974/b32c6346-d68a-4a23-94ae-b57b8c12d83e">
 
 In this example we are emiting states that since they don't change they are going to be stored on caché, having that information stored there is so usefull, for example in the view of searching for a new class, or filtering them.
-
-### Micro-Optimization Strategies
-
-Optimizing app performance is an ongoing process. This section details the micro-optimization strategies implemented in this project. We'll explore the techniques used to identify performance bottlenecks and improve efficiency. This might include optimizing code for specific use cases, reducing memory usage, or leveraging efficient data structures. The section will showcase the results of these optimizations, highlighting the improvements in performance metrics like speed and resource consumption.
-
-#### Performance analysis pre micro-optimizations, Profiling tool
-In this part we are going to focus on three main scenarios, Authenticate, applying to be a monitor, and the dashboard.
-1. Authenticate scenario:
-2. Dashboard scenario:
-
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/985219e8-46b9-4f8b-aba6-c6445bed1bf4)
-
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0dd71728-046e-4a94-9d47-eb102cf21df0)
-
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f7599427-4c19-4426-83d7-edfc3b8aa39a)
-
-#### Micro-optimization design
-#### Implementation
-#### First Strategy
-#### Second Strategy
-#### Performance analysis post micro-optimizations, Profiling tool
-
-### Value Proposition
-
-
-
-### Proposed revenue model
 
 
 ___
