@@ -182,3 +182,4 @@ In this example we are emiting states that since they don't change they are goin
 
 ___
 ### Ethics video
+Here is the link to the ethics video: [LINK TO VIDEO](https://youtu.be/btbGmdnyCA0)
