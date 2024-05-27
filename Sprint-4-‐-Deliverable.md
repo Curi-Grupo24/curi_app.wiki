@@ -78,11 +78,24 @@ Optimizing app performance is an ongoing process. This section details the micro
 #### Performance analysis pre micro-optimizations, Profiling tool
 In this part we are going to focus on three main scenarios, Authenticate, applying to be a monitor, and the dashboard.
 1. Authenticate scenario:
+
+Performance:
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/589711cc-3524-45c0-83d6-aa0374337819)
+
+Memory:
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/3ec5783b-f9f7-489a-bf77-3ca33a64db98)
+
 2. Dashboard scenario:
+
+Performance:
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/985219e8-46b9-4f8b-aba6-c6445bed1bf4)
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0dd71728-046e-4a94-9d47-eb102cf21df0)
+
+Memory:
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f7599427-4c19-4426-83d7-edfc3b8aa39a)
 
