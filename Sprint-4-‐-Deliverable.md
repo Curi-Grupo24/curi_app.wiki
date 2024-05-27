@@ -90,10 +90,9 @@ Memory:
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/3ec5783b-f9f7-489a-bf77-3ca33a64db98)
 
 2. Dashboard scenario:
-
+The performance is really great even though the amount of images that the device has to render its a lot it keeps everything with a good performance as well as the memory management
 Performance:
-
-![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/985219e8-46b9-4f8b-aba6-c6445bed1bf4)
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/d88ec028-6587-40be-a97c-6e6e7a51d4b1)
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/0dd71728-046e-4a94-9d47-eb102cf21df0)
 
