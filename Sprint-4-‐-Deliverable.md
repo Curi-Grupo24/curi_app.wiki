@@ -86,6 +86,22 @@ In this part we are going to focus on three main scenarios, Authenticate, applyi
 
 ![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f7599427-4c19-4426-83d7-edfc3b8aa39a)
 
+3.  Becoming tutor flow.
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/c3cb4b9b-9c4b-4f02-be38-4b0096645648)
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/4b783974-8320-4cee-a7eb-38a1c4f17eb9)
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/45a93395-76c0-49d9-83fb-0f6abb8884d3)
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/6b28369a-9123-4cc2-aa54-784321f6af53)
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/f5f7d386-676e-472b-b7e9-7c4a18b7ed63)
+
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/7f2ecd06-1288-4be5-8f0f-bb780db28c72)
+
+
+
 #### Micro-optimization design
 #### Implementation
 #### First Strategy
@@ -97,6 +113,7 @@ In this part we are going to focus on three main scenarios, Authenticate, applyi
 
 Mobile applications often operate in environments with varying connectivity levels. To ensure a seamless user experience, developers must consider strategies for eventual consistency, where data updates might not be immediately reflected across all devices. This section explores the approaches taken in this project to handle eventual connectivity and maintain data integrity.
 
+![image](https://github.com/Curi-Grupo24/ISIS3510_202410_Team24/assets/53950964/e35465cf-b66b-463e-99ae-02f28af189de)
 We used a way to let the user know when they do not have internet connection and we separate ir in two ways, firstly we implemented an error that returns our firebase auth library, that way it will show a warning message like the one bellow:
 
 
